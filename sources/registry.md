@@ -3,7 +3,7 @@
 - Status: Proposed
 - Maturity: `in-progress` (initial records checked; schema and automation pending)
 - Scope: Initial manually curated source registry and maintenance rules
-- Last reviewed: 2027-01-01
+- Last reviewed: 2027-01-02
 
 ## 1. Purpose
 
@@ -27,11 +27,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 
 - **Title:** ISO/IEC 25010:2023 — Product quality model
 - **Publisher:** ISO / IEC
-- **URL:** https://www.iso.org/standard/25010
+- **URL:** https://www.iso.org/standard/78176.html
 - **Class / type:** A — Normative authority; International Standard
 - **Version / status:** Edition 2; published November 2023; status: current
 - **Applicability:** Product quality model for ICT and software products; publisher describes nine characteristics.
-- **Access date / state:** 2027-01-01 / `verified`
+- **Access date / state:** 2027-01-02 / `verified`
 - **Reuse:** Copyrighted standard (all rights reserved); use metadata and official abstract only, do not reproduce paid normative text
 - **Limitations:** Reference model for specifying, measuring, and evaluating quality, not a universal checklist or certification.
 
@@ -43,9 +43,9 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Class / type:** B — Primary issuing / implementation authority; NIST Special Publication
 - **Version / status:** SP 800-218 v1.1; published February 2022; status: current (final)
 - **Applicability:** High-level secure software development practices integrated into an SDLC.
-- **Access date / state:** 2027-01-01 / `verified`
+- **Access date / state:** 2027-01-02 / `verified`
 - **Reuse:** Generally US public domain (verify item-specific notices and third-party material before reuse)
-- **Limitations:** Recommended practices, not automatically a legal mandate; apply proportionately.
+- **Limitations:** Recommended practices, not automatically a legal mandate; apply proportionately. NIST SP 800-218 Rev. 1 (SSDF v1.2) Initial Public Draft is under development and is not yet a published replacement.
 
 ### SRC-OWASP-ASVS-5.0.0
 
@@ -54,19 +54,31 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **URL:** https://asvs.owasp.org/
 - **Release reference:** https://asvs.owasp.org/downloads/
 - **Class / type:** C — Maintainer / project authority; security verification standard
-- **Version / status:** 5.0.0; publication date: unknown; status: current (stable release at access)
+- **Version / status:** 5.0.0; published May 2025; status: current (stable release at access)
 - **Applicability:** Basis for testing web application technical security controls and secure-development requirements.
-- **Access date / state:** 2027-01-01 / `verified`
+- **Access date / state:** 2027-01-02 / `verified`
 - **Reuse:** CC BY-SA 4.0 per OWASP's [official project identity page](https://owasp.org/projects/asvs) (verify exact artifact and notices before reuse)
 - **Limitations:** Select requirements appropriate to risk and scope; checklist completion alone does not prove security.
+
+### SRC-ECMA-262-2025
+
+- **Title:** ECMAScript 2025 Language Specification
+- **Publisher:** Ecma International / TC39
+- **URL:** https://tc39.es/ecma262/2025/
+- **Class / type:** A — Normative authority; language specification
+- **Version / status:** ECMAScript 2025 (16th edition); published June 2025; status: superseded (superseded by `SRC-ECMA-262-2026`)
+- **Applicability:** Historical ECMAScript 2025 language semantics only; use `SRC-ECMA-262-2026` for current baselines unless a target project explicitly pins ES2025.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** unknown (check specification notices and repository license before reproducing text or assets)
+- **Limitations:** Superseded by `SRC-ECMA-262-2026`. Preserved for historical traceability per the [Source Verification Policy](../governance/source-verification-policy.md).
 
 ### SRC-ECMA-262-2026
 
 - **Title:** ECMAScript 2026 Language Specification
 - **Publisher:** Ecma International / TC39
-- **URL:** https://262.ecma-international.org/
+- **URL:** https://262.ecma-international.org/17.0/
 - **Class / type:** A — Normative authority; language specification
-- **Version / status:** ECMA-262, 17th edition; approved 30 June 2026 and published June 2026; current published edition at access.
+- **Version / status:** ECMA-262, 17th edition; approved 30 June 2026 and published June 2026; status: current (supersedes `SRC-ECMA-262-2025`)
 - **Applicability:** ECMAScript language semantics. Runtime and host APIs require separate platform/vendor documentation.
 - **Access date / state:** 2027-01-02 / `verified`
 - **Reuse:** unknown (check the exact specification and repository notices before reproducing text or assets)
@@ -114,10 +126,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/72089.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published November 2018; confirmed current in 2024. Edition 3 DIS is under development as of 2027-01-02 and is not yet a published replacement.
+- **Version / status:** Edition 2; published November 2018; status: current (confirmed 2024; Edition 3 DIS is under development as of 2027-01-02 and is not yet a published replacement)
 - **Applicability:** Requirements engineering processes and information items for systems and software products and services.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Recheck edition 3 project status before relying on edition 2 for new work.
 
 ### SRC-ISO-IEC-IEEE-42010-2022
@@ -126,10 +138,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/74393.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published November 2022; published status at access.
+- **Version / status:** Edition 2; published November 2022; status: current
 - **Applicability:** Requirements for the structure and expression of architecture descriptions, viewpoints, model kinds, and related frameworks.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Does not prescribe an architecture, architecture method, notation, or tool.
 
 ### SRC-ISO-IEC-IEEE-29119-1-2022
@@ -138,10 +150,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/81291.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published January 2022; published status at access.
+- **Version / status:** Edition 2; published January 2022; status: current
 - **Applicability:** General concepts for the ISO/IEC/IEEE 29119 software testing series.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** General concepts; consult relevant series parts for processes, documentation, or techniques.
 
 ### SRC-ISO-IEC-IEEE-29119-2-2021
@@ -150,10 +162,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/79428.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published October 2021; published status at access.
+- **Version / status:** Edition 2; published October 2021; status: current
 - **Applicability:** Generic test processes to govern, manage, and implement software testing across lifecycle models.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Tailor processes to project context; it does not prescribe one mandatory test toolchain.
 
 ### SRC-ISO-IEC-IEEE-29119-3-2021
@@ -162,10 +174,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/79429.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published October 2021; published status at access.
+- **Version / status:** Edition 2; published October 2021; status: current
 - **Applicability:** Test documentation templates and work products associated with test processes.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Tailor documentation to risk; avoid unnecessary artefacts for low-risk work.
 
 ### SRC-ISO-IEC-IEEE-29119-4-2021
@@ -174,10 +186,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://www.iso.org/standard/79430.html
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published October 2021; published status at access.
+- **Version / status:** Edition 2; published October 2021; status: current
 - **Applicability:** Test design techniques used within test design and implementation.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Techniques should be selected according to requirement characteristics and risk.
 
 ### SRC-ISO-IEC-IEEE-29119-5-2024
@@ -186,10 +198,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** ISO / IEC / IEEE
 - **URL:** https://webstore.iec.ch/en/publication/104399
 - **Class / type:** A — Normative authority; International Standard
-- **Version / status:** Edition 2; published 19 December 2024; active standard at access.
+- **Version / status:** Edition 2; published 19 December 2024; status: current
 - **Applicability:** Keyword-driven test specifications, supporting frameworks, tooling, and data exchange.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Copyrighted standard; cite metadata and link, do not reproduce normative text.
+- **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Relevant only where a keyword-driven approach is selected.
 
 ## 3. Maintenance rules
