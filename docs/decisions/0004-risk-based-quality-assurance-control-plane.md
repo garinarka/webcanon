@@ -35,7 +35,7 @@ Assurance depth is selected from project context, impact, exposure, assets, thre
 
 ### Positive
 
-- Clear separation between documented, implemented, tested, verified, assessed, and certified claims.
+- Clear separation between documented, implemented, tested, verified, assessed-against, conforms-within-scope, and certified claims.
 - Explicit gate outcomes and blocking conditions.
 - Traceability supports change impact and auditability.
 - A reusable model can be adapted to different web project domains.
@@ -92,3 +92,5 @@ Revisit this ADR if practical project assessments show that tiers are ambiguous,
 - [Compliance claims policy](../../quality-assurance/compliance-claims-policy.md)
 - [Source registry](../../sources/registry.md)
 - [System architecture](../architecture/system-architecture.md)
+- [AI Agent Execution Lifecycle](../workflows/agent-execution-lifecycle.md)
+- [ADR 0003: Establish Source Governance and Provenance](./0003-source-governance-and-provenance.md)
