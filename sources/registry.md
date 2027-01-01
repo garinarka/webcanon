@@ -60,17 +60,17 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** CC BY-SA 4.0 per OWASP's [official project identity page](https://owasp.org/projects/asvs) (verify exact artifact and notices before reuse)
 - **Limitations:** Select requirements appropriate to risk and scope; checklist completion alone does not prove security.
 
-### SRC-ECMA-262-2025
+### SRC-ECMA-262-2026
 
-- **Title:** ECMAScript 2025 Language Specification
+- **Title:** ECMAScript 2026 Language Specification
 - **Publisher:** Ecma International / TC39
-- **URL:** https://tc39.es/ecma262/2025/
+- **URL:** https://262.ecma-international.org/
 - **Class / type:** A — Normative authority; language specification
-- **Version / status:** ECMAScript 2025 (16th edition); publication date: unknown; status: current
+- **Version / status:** ECMA-262, 17th edition; approved 30 June 2026 and published June 2026; current published edition at access.
 - **Applicability:** ECMAScript language semantics. Runtime and host APIs require separate platform/vendor documentation.
-- **Access date / state:** 2027-01-01 / `verified`
-- **Reuse:** unknown (check specification notices and repository license before reproducing text or assets)
-- **Limitations:** Dated 2025 snapshot differs from the continuously updated current draft at https://tc39.es/ecma262/.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** unknown (check the exact specification and repository notices before reproducing text or assets)
+- **Limitations:** The living draft at https://tc39.es/ecma262/ may include finished proposals beyond the yearly snapshot; use the dated edition when a reproducible normative baseline is required.
 
 ### SRC-CC-BY-4.0
 
