@@ -1,7 +1,8 @@
 # Verification Evidence Policy
 
 - Status: Proposed
-- Maturity: `in-progress`
+- Maturity: `planned` (policy baseline documented; evidence storage and automation pending)
+- Scope: Evidence quality criteria, provenance, validity states, findings, and revalidation
 - Last reviewed: 2027-01-02
 
 ## 1. Purpose
@@ -54,7 +55,7 @@ A passing unit test does not establish end-to-end behavior. A static scan does n
 | `inconclusive` | Method or result cannot support a pass/fail conclusion |
 | `rejected` | Evidence is irrelevant, unauthenticated, or materially flawed |
 
-Requirement assessment state is separate: `pass`, `fail`, `blocked`, `not-run`, or `not-applicable`.
+Requirement assessment state is separate: `pass`, `fail`, `blocked`, `not-assessed`, or `not-applicable`. Check-execution results (`not-run` and `inconclusive` in Section 2) must never be reported as a `pass` requirement state.
 
 ## 5. Revalidation triggers
 
@@ -72,6 +73,9 @@ Store evidence in an access-controlled location appropriate to sensitivity and a
 
 ## 8. Related documents
 
+- [QA Control Plane](./README.md)
 - [Requirements traceability](./requirements-traceability.md)
 - [Risk-based quality gates](./risk-based-quality-gates.md)
 - [Compliance claims policy](./compliance-claims-policy.md)
+- [AI Agent Execution Lifecycle](../docs/workflows/agent-execution-lifecycle.md)
+- [ADR 0004](../docs/decisions/0004-risk-based-quality-assurance-control-plane.md)

@@ -1,7 +1,8 @@
 # Requirements Traceability
 
 - Status: Proposed
-- Maturity: `in-progress`
+- Maturity: `planned` (policy baseline documented; traceability tooling pending)
+- Scope: Bidirectional traceability from stakeholder needs through release decisions
 - Last reviewed: 2027-01-02
 
 ## 1. Purpose
@@ -14,16 +15,17 @@ Traceability connects why a system exists to what is built and how it is verifie
 flowchart LR
     Need[Stakeholder need] --> Req[Requirement / constraint]
     Req --> Criterion[Acceptance criterion]
-    Criterion --> Attribute[Quality attribute / risk]
+    Req -.-> Attribute[Quality attribute / risk]
+    Attribute -.-> Verify[Verification method]
     Criterion --> Design[Architecture / design decision]
     Design --> Impl[Implementation component]
-    Criterion --> Verify[Verification method]
+    Criterion --> Verify
     Impl --> Verify
     Verify --> Evidence[Evidence and result]
     Evidence --> Decision[Gate / release decision]
 ```
 
-Not every requirement needs a unique architecture decision or component. The links should reflect actual dependencies rather than force artificial one-to-one mappings.
+Not every requirement needs a unique architecture decision or component. The links should reflect actual dependencies rather than force artificial one-to-one mappings, and must be traversable bidirectionally (forward for coverage and verification planning; backward for justification and change-impact analysis).
 
 ## 3. Minimum requirement record
 
@@ -81,6 +83,9 @@ A requirement may be removed or re-scoped only by an authorized owner with a rec
 
 ## 7. Related documents
 
+- [QA Control Plane](./README.md)
+- [Quality model and standard selection](./quality-model-and-standard-selection.md)
 - [Verification evidence policy](./verification-evidence-policy.md)
 - [Risk-based quality gates](./risk-based-quality-gates.md)
 - [Compliance claims policy](./compliance-claims-policy.md)
+- [ADR 0004](../docs/decisions/0004-risk-based-quality-assurance-control-plane.md)

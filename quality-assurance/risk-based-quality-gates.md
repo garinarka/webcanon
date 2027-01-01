@@ -1,7 +1,8 @@
 # Risk-Based Quality Gates
 
 - Status: Proposed
-- Maturity: `in-progress`
+- Maturity: `planned` (policy baseline documented; gate automation pending)
+- Scope: Risk context assessment, T1-T4 assurance tiers, gate lifecycle, outcomes, and exception controls
 - Last reviewed: 2027-01-02
 
 ## 1. Purpose
@@ -35,7 +36,7 @@ Tiers describe the expected depth of assurance, not the acceptability of violati
 | T3 — High | Sensitive personal/financial data, payments, multi-tenant boundaries, significant public exposure, or high business impact | T2 plus documented threat model; security requirements mapped to selected OWASP ASVS controls; authorization and tenant-isolation tests; abuse-case testing; stronger dependency/supply-chain review; performance and resilience tests for critical paths; independent review of high-risk changes; operational recovery plan |
 | T4 — Critical | Safety-impacting, essential service, high-consequence infrastructure, or severe regulatory/contractual obligations | T3 plus domain-specific assurance, formal risk acceptance authority, independent verification as appropriate, validated recovery and incident exercises, strict change control, continuous monitoring, and specialist/legal/regulatory review where required |
 
-These are starting profiles. Project context may require a higher tier or additional controls. No tier exempts applicable law, contract, security obligations, or safety constraints.
+These are starting profiles. Project context may require a higher tier or additional controls. No tier exempts applicable law, contract, security obligations, or safety constraints. AI coding agents must not unilaterally downgrade a project's assurance tier; tier selection and downward adjustments require confirmation from an accountable human owner.
 
 ## 4. Gate lifecycle
 
@@ -59,7 +60,7 @@ A static website may combine several gates into one review. A high-risk service 
 | `blocked` | Required input, environment, or evidence is unavailable | No positive quality claim; resolve blocker |
 | `not-assessed` | Gate was not performed | No positive quality claim |
 
-A critical security, safety, data-integrity, legal, or release-control failure cannot be converted to conditional pass by convenience. Any exception must be authorized by the proper accountable authority, legally permissible, time-bounded where possible, and supported by compensating controls. If the obligation cannot be waived, the change remains blocked.
+A critical security, safety, data-integrity, legal, or release-control failure cannot be converted to conditional pass by convenience. `inconclusive` or `rejected` evidence for a mandatory control cannot produce `pass` or `conditional-pass`; treat it as `blocked` (or `fail` if a defect is confirmed) until valid evidence is obtained. Any exception must be authorized by the proper accountable authority, legally permissible, time-bounded where possible, and supported by compensating controls. If the obligation cannot be waived, the change remains blocked.
 
 ## 6. Blocking conditions
 
@@ -70,7 +71,7 @@ Examples include:
 - Data loss/corruption risk without an acceptable recovery path.
 - Required accessibility or legal acceptance criterion demonstrably unmet.
 - Failed critical business flow or data migration.
-- Missing evidence for a mandatory control.
+- Missing, stale, inconclusive, or rejected evidence for a mandatory control.
 - No viable rollback/recovery for a change whose failure has unacceptable impact.
 - Unresolved conflict that changes a material safety, security, or legal decision.
 
@@ -82,11 +83,14 @@ Record gate ID, project/change/release, scope, selected tier and rationale, appl
 
 ## 8. Waivers and exceptions
 
-For each permitted exception, record the exact criterion, why it is not met, impact, compensating control, approver with authority, affected scope, expiry/review date, and closure evidence. Exceptions cannot waive law or obligations that are not legally waivable. Do not use a blanket waiver for unknown future changes.
+For each permitted exception, record the exact criterion, why it is not met, impact, compensating control, approver with authority, affected scope, expiry/review date, and closure evidence. Exceptions cannot waive law or obligations that are not legally waivable. Do not use a blanket waiver for unknown future changes. AI coding agents must never self-approve exceptions, waivers, or risk acceptance; only a human owner with documented authority may authorize permitted exceptions.
 
 ## 9. Related documents
 
+- [QA Control Plane](./README.md)
 - [Quality model and standard selection](./quality-model-and-standard-selection.md)
 - [Requirements traceability](./requirements-traceability.md)
 - [Verification evidence policy](./verification-evidence-policy.md)
 - [Compliance claims policy](./compliance-claims-policy.md)
+- [Conflict resolution policy](../governance/conflict-resolution-policy.md)
+- [ADR 0004](../docs/decisions/0004-risk-based-quality-assurance-control-plane.md)

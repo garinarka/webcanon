@@ -1,7 +1,8 @@
 # Quality Assurance Control Plane
 
 - Status: Proposed
-- Maturity: `in-progress` (governance baseline documented; executable controls pending)
+- Maturity: `planned` (policy baseline documented; executable controls pending)
+- Scope: Quality assurance control plane overview, workflow, principles, and state boundaries
 - Last reviewed: 2027-01-02
 
 ## Purpose
@@ -16,18 +17,19 @@ flowchart TD
     Req --> Risk[Risk and impact assessment]
     Risk --> Map[Map requirements to quality attributes and sources]
     Map --> Plan[Select proportionate verification methods]
-    Plan --> Build[Implement and verify]
-    Build --> Evidence[Collect evidence and findings]
-    Evidence --> Gate[Evaluate quality gates]
+    Plan --> Impl[Implement scoped changes]
+    Impl --> Verify[Execute planned verification]
+    Verify --> Evidence[Collect evidence and findings]
+    Evidence --> Trace[Update traceability record]
+    Trace --> Gate[Evaluate quality gates]
     Gate --> Decision{Gate outcome}
     Decision -->|Pass| Release[Proceed within approved scope]
-    Decision -->|Conditional pass| Mitigate[Record conditions and owners]
-    Decision -->|Fail / blocked| Remediate[Fix or formally re-scope]
+    Decision -->|Conditional pass| Mitigate[Proceed within documented conditions and track closure]
+    Decision -->|Fail| Remediate[Fix defect or formally re-scope]
+    Decision -->|Blocked| Unblock[Resolve missing input, environment or evidence]
     Decision -->|Not assessed| Clarify[Do not claim verified]
-    Mitigate --> Evidence
-    Remediate --> Plan
-    Evidence --> Trace[Update traceability record]
-    Trace --> Gate
+    Remediate --> Req
+    Unblock --> Verify
 ```
 
 ## Control areas
@@ -53,14 +55,19 @@ flowchart TD
 
 ## Status vocabulary
 
+Repository and control-plane maturity states (matching [WebCanon README](../README.md)):
+
 - `planned`: intended, not yet implemented.
 - `in-progress`: being designed or implemented.
 - `verified`: checked against stated criteria with recorded evidence and scope.
 - `needs-review`: evidence or guidance may be stale or invalidated.
+
+Assessment and applicability states:
+
 - `not-assessed`: no sufficient assessment exists.
 - `not-applicable`: applicability was assessed and rationale recorded.
 
-These are states, not quality grades.
+These are states, not quality grades. Evidence validity (`valid`, `stale`, `invalidated`, `inconclusive`, `rejected`), requirement assessment states, gate outcomes (`pass`, `conditional-pass`, `fail`, `blocked`, `not-assessed`), and compliance claim levels are defined separately in their respective policies and must not be conflated.
 
 ## Implementation boundary
 
@@ -74,4 +81,7 @@ This phase establishes policy and record formats. It does not implement test run
 - [Risk-based quality gates](./risk-based-quality-gates.md)
 - [Compliance claims policy](./compliance-claims-policy.md)
 - [ADR 0004](../docs/decisions/0004-risk-based-quality-assurance-control-plane.md)
+- [WebCanon System Architecture](../docs/architecture/system-architecture.md)
+- [AI Agent Execution Lifecycle](../docs/workflows/agent-execution-lifecycle.md)
+- [Governance overview](../governance/README.md)
 - [Source registry](../sources/registry.md)
