@@ -79,11 +79,23 @@ Rejected because it is difficult to audit and encourages unsupported assumptions
 
 This ADR establishes policies and an initial manually curated registry. It does not implement a machine-readable schema, crawler, freshness monitor, conflict resolver, legal review process, or license compatibility engine. These require separate design and validation.
 
+## Revisit triggers
+
+Reconsider this ADR if:
+- claim-scoped authority classes prove consistently ambiguous or unworkable in practice;
+- manual registry maintenance creates sustained contributor bottlenecks before schema and tooling are introduced;
+- future machine-readable metadata schemas or resolver designs require a materially different provenance, conflict-record, or verification-state model;
+- legal or licensing governance requires formal compliance tooling or external review workflows beyond this baseline.
+
 ## Related documents
 
+- [Governance overview](../../governance/README.md)
 - [Source authority matrix](../../governance/source-authority-matrix.md)
 - [Source verification policy](../../governance/source-verification-policy.md)
 - [Conflict resolution policy](../../governance/conflict-resolution-policy.md)
 - [Licensing and reuse policy](../../governance/licensing-policy.md)
 - [Curated source registry](../../sources/registry.md)
 - [WebCanon System Architecture](../architecture/system-architecture.md)
+- [Knowledge Inheritance and Composition Model](../architecture/knowledge-inheritance.md)
+- [ADR 0001: Adopt a Modular Monorepo](./0001-modular-monorepo.md)
+- [ADR 0002: Keep Canonical Knowledge Independent from Agent Adapters](./0002-canonical-knowledge-and-agent-adapters.md)

@@ -2,6 +2,7 @@
 
 - Status: Proposed
 - Maturity: `planned` (policy defined; automated enforcement pending)
+- Scope: Claim-scoped source authority classes, mapping, and precedence principles
 - Last reviewed: 2027-01-01
 
 ## 1. Purpose
@@ -14,7 +15,7 @@ This matrix defines how WebCanon evaluates source authority. It is not a univers
 |---|---|---|---|
 | A — Normative authority | Applicable legislation, formally adopted standards, specifications, protocol RFCs, and other binding instruments | Normative requirements and behavior within scope | Verify jurisdiction, edition, status, errata, and whether mandatory or voluntary |
 | B — Primary issuing / implementation authority | Official publications and documentation from the responsible standards body, government publisher, vendor, or service owner; release notes and advisories | Authoritative publisher information, product-specific behavior, supported APIs, compatibility, and configuration | Does not establish universal engineering rules or legal compliance |
-| C — Maintainer / project authority | Official repositories, maintainer design documents, issue trackers, security policies | Project intent, implementation detail, known limitations, release status | Discussions may be informal, disputed, stale, or superseded |
+| C — Maintainer / project authority | Official repositories, maintainer design documents, issue trackers, security policies, and official community-maintained project specifications and standards | Project intent, implementation detail, known limitations, release status | Discussions may be informal, disputed, stale, or superseded |
 | D — Empirical / research evidence | Peer-reviewed studies, reproducible experiments, benchmark reports, field research | UX, performance, reliability, and other empirical claims | Findings are bounded by method, sample, environment, date, and external validity |
 | E — Expert secondary interpretation | Reputable technical books, specialist publications, recognized practitioner guidance | Explanation, synthesis, discovery, examples | Verify important claims against primary evidence; not normative authority |
 | F — Community / anecdotal evidence | Forums, Q&A, issue comments, social posts, personal experience | Discover edge cases and questions worth investigating | Not sufficient alone for high-impact or mandatory claims |
@@ -62,9 +63,11 @@ Assess separately: authority, authenticity, applicability, status, traceability,
 - Citations treated as proof of implementation compliance.
 - Old sources treated as current because their URLs still resolve.
 
-## 7. Related policies
+## 7. Related documents
 
 - [Source verification](./source-verification-policy.md)
 - [Conflict resolution](./conflict-resolution-policy.md)
 - [Licensing and reuse](./licensing-policy.md)
 - [Curated source registry](../sources/registry.md)
+- [ADR 0003: Establish Source Governance and Provenance](../docs/decisions/0003-source-governance-and-provenance.md)
+- [Knowledge Inheritance and Composition Model](../docs/architecture/knowledge-inheritance.md)

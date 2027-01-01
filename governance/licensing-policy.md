@@ -2,6 +2,7 @@
 
 - Status: Proposed
 - Maturity: `planned` (policy baseline; no repository-wide license selected)
+- Scope: Third-party reuse guardrails, attribution metadata, and inbound contribution rights
 - Last reviewed: 2027-01-01
 
 ## 1. Purpose
@@ -57,7 +58,7 @@ Use SPDX identifiers/expressions where appropriate. An identifier is metadata, n
 
 ## 7. Contributor and inbound rights
 
-Contributors must confirm that they created submitted material or have sufficient rights to contribute it under the terms WebCanon eventually adopts. Establish a repository license, contribution terms, and inbound-rights model before broad external contributions or distribution of substantial knowledge packages. Contributors cannot relicense third-party content on its owner's behalf.
+Contributors must confirm that they created submitted material or hold sufficient rights to contribute it to WebCanon, and must disclose any third-party material together with its applicable license terms. Establish a repository license, contribution terms, and inbound-rights model before accepting broad external contributions or distributing substantial knowledge packages. Contributors cannot relicense third-party content on its owner's behalf.
 
 ## 8. License decision remains open
 
@@ -76,5 +77,7 @@ The repository-wide license for original documentation, code, generated skills, 
 ## 10. Related documents
 
 - [Source verification](./source-verification-policy.md)
+- [Source authority matrix](./source-authority-matrix.md)
+- [Conflict resolution policy](./conflict-resolution-policy.md)
 - [Curated source registry](../sources/registry.md)
 - [ADR 0003](../docs/decisions/0003-source-governance-and-provenance.md)

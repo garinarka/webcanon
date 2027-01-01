@@ -15,3 +15,10 @@
 6. These policies are governance controls, not legal advice or certification.
 
 Automation and machine-readable schemas are deferred until the metadata model is designed and versioned.
+
+## Related documents
+
+- [Curated source registry](../sources/registry.md)
+- [ADR 0003: Establish Source Governance and Provenance](../docs/decisions/0003-source-governance-and-provenance.md)
+- [WebCanon System Architecture](../docs/architecture/system-architecture.md)
+- [Knowledge Inheritance and Composition Model](../docs/architecture/knowledge-inheritance.md)

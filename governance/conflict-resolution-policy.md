@@ -2,6 +2,7 @@
 
 - Status: Proposed
 - Maturity: `planned` (process documented; resolver not implemented)
+- Scope: Conflict categorization, resolution workflow, outcomes, and escalation rules
 - Last reviewed: 2027-01-01
 
 ## 1. Purpose
@@ -29,11 +30,23 @@ This policy operationalizes conflict handling in the [Knowledge Inheritance and 
 8. Record rationale, alternatives, applicability, reviewer, date, and reconsideration triggers.
 9. Propagate through reviewed changes; never silently overwrite one side.
 
+```mermaid
+flowchart TD
+    Start[Capture competing claims and context] --> Classify[Classify authority and check mandatory constraints]
+    Classify --> Evaluate[Compare version, scope, status and evidence]
+    Evaluate --> Sufficient{Evidence sufficient to resolve?}
+    Sufficient -- Yes --> Record[Record outcome, rationale and triggers]
+    Record --> Propagate[Propagate through reviewed changes]
+    Sufficient -- No --> Material{Materially affects safety, security, legal, licensing or correctness?}
+    Material -- Yes --> Block[Mark unresolved, block implementation and escalate]
+    Material -- No --> Proceed[Mark unresolved, proceed with explicit assumption and recorded risk]
+```
+
 ## 4. Resolution rules
 
-- Applicable legal obligations and explicit safety/security constraints cannot be weakened by a lower-level profile.
+- Applicable legal obligations, explicit safety/security constraints, licensing boundaries, and mandatory WebCanon governance constraints cannot be weakened by a lower-level profile or target-project constraint.
 - Distinguish requirements from recommendations, examples, defaults, and optional practices.
-- Project constraints may narrow permitted choices or reject optional guidance, but cannot waive applicable law.
+- Target-project constraints and profiles may narrow permitted choices or opt out of non-mandatory recommendations and optional practices (with recorded rationale), but cannot waive applicable law, security, licensing, or mandatory WebCanon governance boundaries.
 - Version-matched official documentation is preferred for product behavior; newer docs for another major version are not automatically controlling.
 - Specific guidance may specialize general guidance only within its scope.
 - Vertical inheritance does not automatically outrank peer modules.
@@ -68,3 +81,5 @@ Capture stable ID, date, affected modules/profile, competing claims and exact so
 - [Knowledge Inheritance and Composition Model](../docs/architecture/knowledge-inheritance.md)
 - [Source authority matrix](./source-authority-matrix.md)
 - [Source verification policy](./source-verification-policy.md)
+- [Licensing and reuse policy](./licensing-policy.md)
+- [ADR 0003: Establish Source Governance and Provenance](../docs/decisions/0003-source-governance-and-provenance.md)

@@ -2,6 +2,7 @@
 
 - Status: Proposed
 - Maturity: `planned` (manual policy; automated checks pending)
+- Scope: Source admission, minimum metadata, verification states, freshness cadence, and claim traceability
 - Last reviewed: 2027-01-01
 
 ## 1. Purpose
@@ -49,7 +50,7 @@ A verified record means its metadata and stated applicability were checked; it d
 | `needs-review` | Previously checked, but a trigger suggests staleness or changed applicability | Avoid for new high-impact guidance until reviewed |
 | `withdrawn` | Withdrawn, invalid, inaccessible without reliable archive, or unsuitable | Historical context only with warning |
 
-Source verification is separate from knowledge maturity and implementation evidence.
+Source verification is separate from knowledge maturity and implementation evidence. Although `verified` and `needs-review` also appear in [WebCanon README](../README.md)'s knowledge-module maturity vocabulary, they track separate dimensions (source metadata and applicability verification vs knowledge-module maturity) and must be recorded in distinct fields.
 
 ## 5. Review triggers and suggested cadence
 
@@ -63,7 +64,7 @@ Recheck on new releases, supersession, errata, advisories, broken or materially 
 | Research and benchmark claims | 365 days or before use in a different context |
 | Licensing/legal notices | Before reuse and whenever terms may have changed |
 
-These are operational defaults, not guarantees. High-risk claims may need shorter intervals.
+These are operational defaults, not guarantees. High-risk claims may need shorter intervals. When a review trigger fires or the suggested maximum interval elapses without re-verification, transition the source record from `verified` to `needs-review` until it is rechecked.
 
 ## 6. Version and status rules
 
@@ -84,4 +85,6 @@ Future tooling may check URL availability, metadata shape, dates, and known vers
 
 - [Source authority matrix](./source-authority-matrix.md)
 - [Conflict resolution policy](./conflict-resolution-policy.md)
+- [Licensing and reuse policy](./licensing-policy.md)
 - [Curated source registry](../sources/registry.md)
+- [ADR 0003: Establish Source Governance and Provenance](../docs/decisions/0003-source-governance-and-provenance.md)
