@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-This matrix defines how WebCanon evaluates source authority. It is not a universal ranking of publishers. Authority depends on the claim, source role, version, and applicability. A standards body may be authoritative for a standard but not for a framework's undocumented runtime behavior; a vendor is authoritative for its own API but cannot override applicable law.
+This matrix defines how WebCanon evaluates source authority. It is not a universal ranking of publishers. Authority depends on the claim, source role, version, and applicability. A standards body may be authoritative for a standard but not for a framework's undocumented runtime behavior; a vendor is authoritative for its own API but cannot override applicable law. **Authority class and normative force are separate:** a standard may be normative within its own specification without being legally mandatory for every project. Legal or contractual adoption, jurisdiction, and scope determine whether compliance is obligatory.
 
 ## 2. Authority classes
 

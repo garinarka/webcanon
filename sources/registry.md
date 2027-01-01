@@ -39,7 +39,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Secure Software Development Framework (SSDF) Version 1.1
 - **Publisher:** National Institute of Standards and Technology (NIST)
 - **URL:** https://csrc.nist.gov/pubs/sp/800/218/final
-- **Class / type:** A — Recognized government framework; NIST Special Publication
+- **Class / type:** B — Primary government publication authority; NIST Special Publication
 - **Version / status:** SP 800-218 v1.1; final; February 2022
 - **Applicability:** High-level secure software development practices integrated into an SDLC.
 - **Access date / state:** 2027-01-01 / `verified`
@@ -52,11 +52,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** OWASP Foundation / ASVS Project
 - **URL:** https://asvs.owasp.org/
 - **Release reference:** https://asvs.owasp.org/downloads/
-- **Class / type:** A — Recognized security verification standard / project authority
+- **Class / type:** C — Maintainer / project authority; security verification standard
 - **Version / status:** 5.0.0; stable release at access
 - **Applicability:** Basis for testing web application technical security controls and secure-development requirements.
 - **Access date / state:** 2027-01-01 / `verified`
-- **Reuse:** OWASP project page identifies CC BY-SA 4.0 for project documentation; verify exact artifact and notices.
+- **Reuse:** OWASP's [official project identity page](https://owasp.org/projects/asvs) identifies CC BY-SA 4.0 for project documentation; verify exact artifact and notices.
 - **Limitations:** Select requirements appropriate to risk and scope; checklist completion alone does not prove security.
 
 ### SRC-ECMA-262-2025
@@ -89,7 +89,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** SPDX Project / Linux Foundation
 - **URL:** https://spdx.org/licenses/
 - **Class / type:** B — Primary project reference; license identifier catalogue
-- **Version / status:** Living list; check current list and specification at use time
+- **Version / status:** SPDX License List 3.29.0 (2026-09-16) at access; check current list and specification at use time
 - **Applicability:** Standardized identifiers and canonical URLs for common licenses and exceptions.
 - **Access date / state:** 2027-01-01 / `verified`
 - **Reuse:** Follow SPDX site terms and preserve notices.
