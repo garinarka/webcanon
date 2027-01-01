@@ -15,7 +15,7 @@ A repository split by every technology or domain would create cross-repository c
 
 Use a **modular monorepo** with explicit knowledge and control-plane boundaries. Keep canonical knowledge, governance, profiles, agent-facing packages, tooling, and documentation logically separated within one repository.
 
-The monorepo is the canonical source location. Agent Skills and future CLI packages may be distributed independently, but their generated or packaged content must remain traceable to canonical sources.
+The monorepo is the canonical source location. Agent Skills and future CLI packages may be distributed independently, but their generated or packaged content must remain traceable to canonical sources. The versioning policy across canonical modules, skills, and CLI packages (unified vs independent versioning) is intentionally deferred to a subsequent ADR once the module manifest schema is established.
 
 ## Rationale
 
@@ -69,3 +69,10 @@ Reconsider this ADR if:
 - modules need independent access controls or incompatible release cycles;
 - cross-module coordination becomes more costly than repository fragmentation;
 - distribution requirements cannot be met cleanly from the monorepo.
+
+## Related documents
+
+- [WebCanon System Architecture](../architecture/system-architecture.md)
+- [Knowledge Inheritance and Composition Model](../architecture/knowledge-inheritance.md)
+- [ADR 0002: Keep Canonical Knowledge Independent from Agent Adapters](./0002-canonical-knowledge-and-agent-adapters.md)
+- [WebCanon README](../../README.md)

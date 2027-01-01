@@ -1,7 +1,8 @@
 # AI Agent Execution Lifecycle
 
 - Status: Proposed
-- Maturity: Workflow specification; automation pending
+- Maturity: `planned` (workflow specification; automation pending)
+- Scope: End-to-end AI coding agent workflow on target web projects
 
 ## 1. Purpose
 
@@ -14,15 +15,20 @@ flowchart TD
     A[Receive task and constraints] --> B[Inspect repository]
     B --> C[Detect technologies and versions]
     C --> D[Identify application domain and risk]
-    D --> E[Resolve applicable knowledge]
-    E --> F[Verify sources and applicability]
+    D --> E[Select profile and resolve knowledge]
+    E --> F[Verify primary sources and applicability]
     F --> G[Create implementation plan]
-    G --> H[Implement scoped changes]
+    G --> Gate{Approval or decision needed?}
+    Gate -- Yes --> Approve[Request user confirmation]
+    Approve --> H[Implement scoped changes]
+    Gate -- No --> H
     H --> I[Run tests and quality checks]
     I --> J{Acceptance criteria met?}
-    J -- No --> K[Fix, document limitation, or request decision]
-    K --> H
-    J -- Yes --> L[Summarize changes and evidence]
+    J -- No --> K{Fixable within scope?}
+    K -- Yes --> H
+    K -- Plan change needed --> G
+    K -- Blocked or unavailable --> L[Summarize changes, evidence and limitations]
+    J -- Yes --> L
     L --> M[Record deviations and follow-up risks]
 ```
 
@@ -46,11 +52,11 @@ Identify the application domain and the impact of failure. Use risk to determine
 
 ### Stage 5 — Knowledge resolution
 
-Load Global Core and applicable technology, ecosystem, infrastructure, architecture, and domain modules. Apply version and source governance. Keep a record of selected modules and important exclusions.
+Select or compose the applicable project profile following the [Knowledge Inheritance and Composition Model](../architecture/knowledge-inheritance.md). Load Global Core and applicable technology, ecosystem, infrastructure, architecture, and domain modules. Apply version, source, and conflict rules, and keep a record of selected modules, important exclusions, and any unresolved conflicts.
 
 ### Stage 6 — Evidence verification
 
-Prefer official, version-matched documentation for normative behavior and vendor-specific APIs. Use standards bodies for standards, and clearly label secondary explanations or empirical research. Check that sources are relevant to the installed version.
+Whereas Stage 5 resolves canonical WebCanon modules, Stage 6 verifies primary external documentation and standards for specific normative APIs and behaviors required by the task. Prefer official, version-matched documentation for vendor-specific APIs, use standards bodies for standards, and clearly label secondary explanations or empirical research. Check that sources are relevant to the installed version.
 
 ### Stage 7 — Planning
 
@@ -62,6 +68,8 @@ Produce a scoped plan containing:
 - tests and verification steps;
 - expected deliverables.
 
+Unresolved questions that materially affect the solution, as well as destructive or high-impact changes, require user confirmation before proceeding to Stage 8.
+
 ### Stage 8 — Implementation
 
 Follow existing project conventions unless there is a justified reason to change them. Make small, reviewable changes. Protect secrets, validate untrusted input, and avoid unrelated refactors.
@@ -72,7 +80,7 @@ Run checks appropriate to the project and change. Examples include unit/integrat
 
 ### Stage 10 — Reporting
 
-Summarize what changed, what was verified, what was not verified, known risks, and any deviations from guidance. Never report a check as passed if it was not run or its result was not observed.
+Summarize what changed, what was verified, what was not verified, known risks, and any deviations from guidance. Never report a check as passed if it was not run or its result was not observed. Record validated gaps or corrections affecting WebCanon itself as follow-up recommendations for human review; do not mutate WebCanon's canonical knowledge base directly during target-project execution.
 
 ## 4. Execution rules
 
@@ -105,3 +113,10 @@ The concrete evidence schema is deferred to the Quality Assurance and Governance
 - Knowledge selection is explainable.
 - Implementation and verification are separate activities.
 - Reporting distinguishes passed, failed, skipped, and unavailable checks.
+
+## 7. Related documents
+
+- [WebCanon System Architecture](../architecture/system-architecture.md)
+- [Knowledge Inheritance and Composition Model](../architecture/knowledge-inheritance.md)
+- [ADR 0002: Keep Canonical Knowledge Independent from Agent Adapters](../decisions/0002-canonical-knowledge-and-agent-adapters.md)
+- [WebCanon README](../../README.md)

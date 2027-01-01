@@ -1,7 +1,8 @@
 # Knowledge Inheritance and Composition Model
 
 - Status: Proposed
-- Maturity: Conceptual model; resolver implementation pending
+- Maturity: `planned` (conceptual model; resolver implementation pending)
+- Scope: Knowledge hierarchy, composition, precedence, and resolution lifecycle
 
 ## 1. Purpose
 
@@ -43,12 +44,13 @@ A profile declares references and constraints; it should not copy entire inherit
 
 The following rules are proposed:
 
-1. Legal, security, and repository-level governance constraints are mandatory boundaries and cannot be overridden by a lower-level profile.
-2. Explicit project constraints may narrow the applicable solution space, but must not invalidate higher-priority security or legal requirements.
+1. Legal, security, and WebCanon governance constraints are mandatory boundaries and cannot be overridden by a lower-level profile or target-project constraint.
+2. Explicit target-project constraints and profiles may narrow the applicable solution space or opt out of non-mandatory recommendations and optional practices (with recorded rationale), but must not weaken mandatory legal, security, or WebCanon governance requirements.
 3. Version-specific official documentation takes precedence over generic examples for behavior that changed between versions.
 4. Framework or library guidance specializes language-level guidance only within that framework or library's scope.
-5. When sources conflict, record the conflict, source authority, version applicability, and rationale. Do not silently select whichever instruction is more convenient.
-6. If the conflict cannot be resolved with sufficient evidence, surface it as an unresolved issue and ask for clarification where it affects implementation.
+5. For cross-dimensional (peer-module) conflicts (for example, framework vs library, database vs ORM, or architecture pattern vs framework default), vertical inheritance alone does not decide precedence; resolve using scope specificity, version-matched authoritative sources, and explicit profile configuration, recording the rationale.
+6. When sources conflict, record the conflict, source authority, version applicability, and rationale. Do not silently select whichever instruction is more convenient.
+7. If the conflict cannot be resolved with sufficient evidence, surface it as an unresolved issue and ask for clarification where it affects implementation.
 
 This is a proposed policy. Detailed source authority classes and conflict algorithms belong to governance work.
 
@@ -58,19 +60,16 @@ A project context should record, where applicable:
 
 | Field | Example |
 |---|---|
-| Language | PHP |
-| Language version | 8.3.x |
-| Framework | Laravel |
-| Framework version | 11.x |
-| Runtime | Node.js |
-| Runtime version | 22.x |
-| Package manager | npm |
-| Database | PostgreSQL |
-| Database version | 16.x |
+| Languages | PHP, TypeScript |
+| Language versions | PHP 8.3.x, TypeScript 5.x |
+| Frameworks | Laravel 11.x, Next.js 15.x |
+| Runtimes | PHP-FPM 8.3, Node.js 22.x |
+| Package managers | Composer, npm |
+| Database | PostgreSQL 16.x |
 | Rendering/router mode | Next.js App Router |
-| Evidence | composer.lock, package-lock.json, configuration |
+| Evidence | composer.lock, package-lock.json, next.config.*, config/database.php |
 
-The values above are examples only. Actual values must be detected from project files or confirmed by the user.
+The values above illustrate a polyglot example only. Actual values must be detected from project files or confirmed by the user. Multi-stack or monorepo target projects may require multiple values per field or scoped sub-contexts per workspace or service; exact scoping rules are tracked as an open design question in [WebCanon System Architecture](./system-architecture.md).
 
 Detection should prefer explicit, machine-readable evidence such as manifests, lockfiles, runtime configuration, and framework configuration. If evidence is absent or contradictory, mark the value unknown or ambiguous rather than guessing.
 
@@ -81,7 +80,7 @@ A future module manifest should be able to express:
 - Stable module identifier.
 - Display name and concise purpose.
 - Module type and domain.
-- Maturity/status.
+- Maturity/status (using the controlled labels in [WebCanon README](../../README.md): `planned`, `in-progress`, `verified`, `needs-review`).
 - Supported technology and version ranges.
 - Required and optional dependencies.
 - Inherited or related modules.
@@ -99,18 +98,23 @@ flowchart TD
     Start[Project inspected] --> Detect[Detect stack and versions]
     Detect --> Confidence{Evidence sufficient?}
     Confidence -- No --> Clarify[Mark unknown or request clarification]
-    Confidence -- Yes --> Profile[Select or compose profile]
+    Clarify --> Proceed{Can proceed safely?}
+    Proceed -- No --> Pause[Pause resolution until clarified]
+    Proceed -- Yes --> Profile[Select or compose profile]
+    Confidence -- Yes --> Profile
     Profile --> Collect[Collect inherited and optional modules]
     Collect --> Filter[Filter by version and applicability]
     Filter --> Conflict{Conflicts found?}
     Conflict -- Yes --> Resolve[Apply governance and record rationale]
-    Conflict -- No --> Order[Order resolved modules]
-    Resolve --> Order
+    Resolve --> Resolved{Resolved with evidence?}
+    Resolved -- Yes --> Order[Order resolved modules]
+    Resolved -- No --> Escalate[Surface unresolved conflict and request clarification]
+    Escalate --> Order
+    Conflict -- No --> Order
     Order --> Output[Produce resolved knowledge context]
-    Clarify --> Output
 ```
 
-A future resolver must provide explainability: it should be possible to inspect why a module was selected, excluded, or superseded.
+A future resolver must provide explainability: it should be possible to inspect why a module was selected, excluded, or superseded. Unresolved conflicts surfaced at `Escalate` remain explicitly flagged in the resolved context and block implementation where they materially affect the change.
 
 ## 8. Non-goals
 
@@ -127,3 +131,11 @@ A future resolver must provide explainability: it should be possible to inspect 
 - Profiles reference modules rather than duplicating them.
 - Ambiguous detection and unresolved conflicts remain visible.
 - Version and source applicability are considered during resolution.
+
+## 10. Related documents
+
+- [WebCanon System Architecture](./system-architecture.md)
+- [AI Agent Execution Lifecycle](../workflows/agent-execution-lifecycle.md)
+- [ADR 0001: Adopt a Modular Monorepo](../decisions/0001-modular-monorepo.md)
+- [ADR 0002: Keep Canonical Knowledge Independent from Agent Adapters](../decisions/0002-canonical-knowledge-and-agent-adapters.md)
+- [WebCanon README](../../README.md)
