@@ -86,3 +86,7 @@ Revisit this decision when:
 - [Profiles](../../profiles/README.md)
 - [System architecture](../architecture/system-architecture.md)
 - [ADR 0001: Adopt a Modular Monorepo](./0001-modular-monorepo.md)
+- [ADR 0002: Keep Canonical Knowledge Independent from Agent Adapters](./0002-canonical-knowledge-and-agent-adapters.md)
+- [ADR 0003: Establish Source Governance and Provenance](./0003-source-governance-and-provenance.md)
+- [ADR 0004: Establish a Risk-Based Quality Assurance Control Plane](./0004-risk-based-quality-assurance-control-plane.md)
+- [Conflict resolution policy](../../governance/conflict-resolution-policy.md)
