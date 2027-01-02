@@ -35,7 +35,7 @@ The architecture is organized into these logical layers:
 | Distribution and tooling | Detection, resolution, packaging, validation, and installation tools | `packages/`, `tools/` |
 | Documentation and evidence | `docs/` (architecture records, workflows, ADRs), `sources/` (curated source registry and references), and optional `research/` (empirical studies or benchmarks introduced only when warranted) | `docs/`, `sources/`, `research/` |
 
-These locations are architectural boundaries, not a requirement to create every directory or file immediately. A directory should be introduced when it has meaningful content and an owner/responsibility; for example, `skills/` and `research/` are planned boundaries not yet materialized, consistent with [ADR 0001](../decisions/0001-modular-monorepo.md).
+These locations are architectural boundaries, not a requirement to create every directory or file immediately. A directory should be introduced when it has meaningful content and an owner/responsibility; for example, `research/` remains an optional boundary not yet materialized, consistent with [ADR 0001](../decisions/0001-modular-monorepo.md).
 
 ## 4. High-level relationship
 
