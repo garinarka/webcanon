@@ -330,10 +330,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** The PHP Documentation Group / PHP Project
 - **URL:** https://www.php.net/manual/en/
 - **Class / type:** B — Primary issuing / implementation authority; official language and runtime documentation
-- **Version / status:** Living manual; the manual identifies coverage for PHP 7 and PHP 8; status: current at access (manual front matter dated 1 January 2027)
+- **Version / status:** Living manual; covers PHP 7.0.0 through PHP 8.x; status: current at access (manual front matter dated 2027-01-02)
 - **Applicability:** PHP language reference, core runtime, built-in functions, extensions, configuration, security guidance, and migration documentation. Use the relevant section and changelog for the claim and target version.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Manual text and comments are distributed under Creative Commons Attribution 3.0 or later per the official copyright notice; verify individual notices and third-party material before reproducing.
+- **Reuse:** Manual content (including user-contributed notes per About user notes) is licensed under Creative Commons Attribution 3.0 or later per the official manual copyright notice; verify individual notices and third-party material before reproducing.
 - **Limitations:** Official project documentation, not a claim that PHP has a separately ratified formal language specification. Some pages describe extension or SAPI behavior rather than language semantics; identify the relevant layer.
 
 ### SRC-PHP-SUPPORTED-VERSIONS
@@ -367,10 +367,46 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **URL:** https://www.php.net/releases/8.6/en.php
 - **Class / type:** B — Primary issuing / implementation authority; official language release announcement
 - **Version / status:** PHP 8.6.0; released 19 November 2026; status: current major/minor release line at access
-- **Applicability:** High-level description of PHP 8.6 language and runtime additions, including partial function application, the Duration class, polling API, `clamp()`, `SortDirection`, and readonly property defaults.
+- **Applicability:** High-level description of PHP 8.6 language and runtime additions, including partial function application, the `\Time\Duration` class, `Io\Poll` polling API, `clamp()`, `SortDirection` enum, and readonly property defaults.
 - **Access date / state:** 2027-01-02 / `verified`
 - **Reuse:** Check the PHP website and manual notices before reproducing announcement text or assets.
 - **Limitations:** Announcement is a release overview, not a complete specification or migration checklist. Consult the versioned manual and migration guide for detailed behavior and compatibility.
+
+### SRC-PHP-83-MIGRATION
+
+- **Title:** Migrating from PHP 8.2.x to PHP 8.3.x
+- **Publisher:** The PHP Documentation Group / PHP Project
+- **URL:** https://www.php.net/manual/en/migration83.php
+- **Class / type:** B — Primary issuing / implementation authority; official version migration guide
+- **Version / status:** PHP 8.3 migration guide; status: current for the 8.2-to-8.3 migration at access
+- **Applicability:** New features (including typed class constants, dynamic class constant fetch, `#[\Override]`, `json_validate()`), backward-incompatible changes, and deprecations when upgrading from PHP 8.2 to PHP 8.3.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** PHP Manual content is covered by the manual's Creative Commons Attribution 3.0 or later notice; verify individual notices and third-party material before reproducing.
+- **Limitations:** Covers the 8.2-to-8.3 transition only; review each intervening migration guide when upgrading across multiple branches.
+
+### SRC-PHP-84-MIGRATION
+
+- **Title:** Migrating from PHP 8.3.x to PHP 8.4.x
+- **Publisher:** The PHP Documentation Group / PHP Project
+- **URL:** https://www.php.net/manual/en/migration84.php
+- **Class / type:** B — Primary issuing / implementation authority; official version migration guide
+- **Version / status:** PHP 8.4 migration guide; status: current for the 8.3-to-8.4 migration at access
+- **Applicability:** New features (including property hooks, asymmetric property visibility, lazy objects, `#[\Deprecated]`), backward-incompatible changes, and deprecations when upgrading from PHP 8.3 to PHP 8.4.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** PHP Manual content is covered by the manual's Creative Commons Attribution 3.0 or later notice; verify individual notices and third-party material before reproducing.
+- **Limitations:** Covers the 8.3-to-8.4 transition only; review each intervening migration guide when upgrading across multiple branches.
+
+### SRC-PHP-85-MIGRATION
+
+- **Title:** Migrating from PHP 8.4.x to PHP 8.5.x
+- **Publisher:** The PHP Documentation Group / PHP Project
+- **URL:** https://www.php.net/manual/en/migration85.php
+- **Class / type:** B — Primary issuing / implementation authority; official version migration guide
+- **Version / status:** PHP 8.5 migration guide; status: current for the 8.4-to-8.5 migration at access
+- **Applicability:** New features (including the always-enabled URI extension, pipe operator, `clone()` with `$withProperties`, `#[\NoDiscard]`, closures and first-class callables in constant expressions), backward-incompatible changes, and deprecations when upgrading from PHP 8.4 to PHP 8.5.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** PHP Manual content is covered by the manual's Creative Commons Attribution 3.0 or later notice; verify individual notices and third-party material before reproducing.
+- **Limitations:** Covers the 8.4-to-8.5 transition only; review each intervening migration guide when upgrading across multiple branches.
 
 ### SRC-PHP-86-MIGRATION
 
