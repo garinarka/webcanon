@@ -11,7 +11,15 @@
 
 This module documents Laravel-specific architecture and behavior. The versioned [Laravel 13.x documentation](../../../sources/registry.md#src-laravel-13x-docs) is the primary project reference; the [13.x release notes](../../../sources/registry.md#src-laravel-13x-releases) establish release policy, support dates, and the PHP compatibility range.
 
-Laravel 13.x requires PHP 8.3 or later. Its release notes list PHP 8.3–8.6 as supported versions. This is a dated framework compatibility statement, not a guarantee that every Laravel 13 application dependency supports the same range. Recheck the versioned release notes and the project's dependency constraints before asserting compatibility.
+Laravel 13.x requires PHP 8.3 or later. Keep five compatibility layers distinct rather than collapsing them into one claim:
+
+- **Framework minimum PHP requirement:** `PHP >= 8.3` per deployment requirements and `"php": "^8.3"` in `laravel/framework` `13.x/composer.json` (plus required extensions: `Ctype`, `cURL`, `DOM`, `Fileinfo`, `Filter`, `Hash`, `Mbstring`, `OpenSSL`, `PCRE`, `PDO`, `Session`, `Tokenizer`, and `XML`).
+- **Officially supported PHP versions:** `PHP 8.3–8.6` on the moving `13.x` release notes as of `2027-01-02` (expanded from `8.3–8.5` after PHP 8.6 shipped on 19 November 2026, following Laravel 13's 17 March 2026 release).
+- **Third-party dependency compatibility:** independently constrained; verify each package (for example, the Laravel 13 upgrade guide notes dependency floors such as `phpunit/phpunit` `^12.0` and `pestphp/pest` `^4.0` where adopted).
+- **Installed project runtime:** the actual PHP versions running CLI and web SAPIs in each environment.
+- **Project's declared compatibility range:** the range the application or package commits to supporting and testing.
+
+Recheck the versioned release notes and the project's lockfile constraints before asserting compatibility.
 
 At the review date, Laravel 13 was released on 17 March 2026. The published support policy lists bug fixes through Q3 2027 and security fixes through 17 March 2028. These dates are snapshots and must be rechecked before making current support claims.
 
@@ -67,9 +75,11 @@ Those concerns belong in language, library, database, infrastructure, or project
 
 ## 7. References
 
-- [Laravel 13.x documentation](../../../sources/registry.md#src-laravel-13x-docs)
-- [Laravel 13.x release notes](../../../sources/registry.md#src-laravel-13x-releases)
-- [Laravel 13.x deployment guidance](../../../sources/registry.md#src-laravel-13x-deployment)
+- [SRC-LARAVEL-13X-DOCS](../../../sources/registry.md#src-laravel-13x-docs)
+- [SRC-LARAVEL-13X-RELEASES](../../../sources/registry.md#src-laravel-13x-releases)
+- [SRC-LARAVEL-13X-UPGRADE](../../../sources/registry.md#src-laravel-13x-upgrade)
+- [SRC-LARAVEL-13X-DEPLOYMENT](../../../sources/registry.md#src-laravel-13x-deployment)
+- [PHP Framework Ecosystems](../README.md)
 - [PHP language ecosystem](../../../languages/php/README.md)
 - [Source verification policy](../../../governance/source-verification-policy.md)
 - [Verification evidence policy](../../../quality-assurance/verification-evidence-policy.md)

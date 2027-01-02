@@ -15,6 +15,7 @@ Framework guidance must be pinned to a framework major/minor documentation track
 
 | Ecosystem | Module | Coverage |
 |---|---|---|
+| PHP | [PHP Framework Ecosystems](./php/README.md) | Ecosystem index ([Laravel 13.x](./php/laravel/README.md) baseline) |
 | PHP | [Laravel](./php/laravel/README.md) | Initial Laravel 13.x baseline |
 | PHP | Symfony | Planned; not yet researched |
 | JavaScript / TypeScript | React, Next.js, Vue | Planned; not yet researched |
@@ -41,6 +42,8 @@ No framework detector, framework-version resolver, compatibility analyzer, or au
 
 ## 5. Related documents
 
+- [PHP Framework Ecosystems](./php/README.md)
+- [Library and Ecosystem Knowledge](../libraries/README.md)
 - [Programming Language Ecosystems](../languages/README.md)
 - [PHP Language Ecosystem](../languages/php/README.md)
 - [Knowledge inheritance and composition](../docs/architecture/knowledge-inheritance.md)

@@ -67,6 +67,7 @@ Record:
 ## 6. References
 
 - [SRC-LARAVEL-13X-RELEASES](../../../sources/registry.md#src-laravel-13x-releases)
+- [SRC-LARAVEL-13X-UPGRADE](../../../sources/registry.md#src-laravel-13x-upgrade)
 - [SRC-LARAVEL-13X-DEPLOYMENT](../../../sources/registry.md#src-laravel-13x-deployment)
 - [Verification Evidence Policy](../../../quality-assurance/verification-evidence-policy.md)
 - [Risk-based quality gates](../../../quality-assurance/risk-based-quality-gates.md)
