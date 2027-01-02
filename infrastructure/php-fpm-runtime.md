@@ -15,7 +15,7 @@ Do not confuse CLI PHP with the PHP-FPM runtime. They may load different binarie
 
 **Never expose PHP-FPM to an untrusted network.** A client able to connect to the FastCGI listener can influence FastCGI parameters, including `PHP_VALUE` and `PHP_ADMIN_VALUE` in relevant configurations, and may be able to execute arbitrary code.
 
-Prefer a Unix domain socket with restrictive filesystem permissions when the web server and FPM share a host. If TCP is required, bind to a private interface, restrict network access, and configure allowed clients/firewall rules. A private subnet is not a substitute for explicit access control.
+Prefer a Unix domain socket with restrictive filesystem permissions when the web server and FPM share a host. If TCP is required, bind to a private interface, restrict network access, and configure explicit `listen.allowed_clients` and firewall rules—`listen.allowed_clients` is unset by default and accepts any client address on a TCP listener otherwise. A private subnet is not a substitute for explicit access control. Ensure web-server routing (for example, validating existing `.php` entry points via `try_files` and setting `cgi.fix_pathinfo=0` where applicable) prevents arbitrary uploaded files from being forwarded to FPM as PHP scripts.
 
 ## 3. Pools and process manager
 
@@ -35,7 +35,7 @@ Use FPM slow logs and status information to investigate slow scripts and worker 
 
 - Keep production error display disabled; send diagnostics to protected logs.
 - Restrict access to FPM sockets, status pages, and configuration files.
-- Do not expose environment variables or secrets through diagnostics.
+- Do not expose environment variables or secrets through diagnostics. Note that `clear_env` defaults to `yes`, clearing host environment variables in workers before applying explicit pool `env[...]` definitions.
 - Use separate Unix identities and pools where isolation is required.
 - Review uploaded-file, memory, execution-time, and request-size limits with the web server and application.
 - Keep PHP, FPM, extensions, and operating system packages patched.
@@ -46,6 +46,8 @@ Verify CLI and FPM versions/configuration separately, listener binding and permi
 
 ## 7. References
 
-- [PHP-FPM installation and configuration](../sources/registry.md#src-php-fpm-manual)
-- [PHP-FPM configuration directives](../sources/registry.md#src-php-fpm-configuration)
+- [SRC-PHP-FPM-MANUAL](../sources/registry.md#src-php-fpm-manual)
+- [SRC-PHP-FPM-CONFIGURATION](../sources/registry.md#src-php-fpm-configuration)
 - [Web serving and TLS](./web-serving-and-tls.md)
+- [PHP runtime and versioning](../languages/php/runtime-and-versioning.md)
+- [Global web security](../core/web-security/README.md)

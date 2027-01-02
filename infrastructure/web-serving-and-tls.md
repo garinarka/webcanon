@@ -16,7 +16,7 @@ This is an example topology, not a required architecture. A load balancer, CDN, 
 
 A reverse proxy forwards requests to an upstream service. Configure upstream destinations explicitly and restrict direct access to the application runtime where it is not intended to be public.
 
-Forwarded headers such as Host, X-Forwarded-For, X-Forwarded-Proto, and standardized Forwarded metadata are security-sensitive. Trust only headers written by known proxy hops. Configure the application framework's trusted-proxy policy to match the real network topology; blindly trusting client-supplied forwarding headers can enable IP spoofing, host-header abuse, or incorrect secure-URL decisions.
+Forwarded headers such as Host, X-Forwarded-For, X-Forwarded-Proto, and standardized Forwarded metadata are security-sensitive. Trust only headers written by known proxy hops. In Nginx, `$proxy_add_x_forwarded_for` appends `$remote_addr` to any client-supplied `X-Forwarded-For`, so untrusted edge proxies must either overwrite the header with `$remote_addr` or configure downstream trusted-proxy lists to ignore untrusted leftmost entries. Configure the application framework's trusted-proxy policy to match the real network topology; blindly trusting client-supplied forwarding headers can enable IP spoofing, host-header abuse, or incorrect secure-URL decisions.
 
 Set appropriate upstream connection, send, and read timeouts based on workload. A proxy read timeout is commonly an interval between read operations, not necessarily a total request deadline. Apply body-size and rate limits based on application requirements rather than copying arbitrary examples.
 
@@ -44,7 +44,7 @@ Inspect the effective running configuration, not only the source template. Test 
 
 ## 6. References
 
-- [Nginx proxy module](../sources/registry.md#src-nginx-proxy)
-- [Nginx HTTPS configuration](../sources/registry.md#src-nginx-https)
+- [SRC-NGINX-PROXY](../sources/registry.md#src-nginx-proxy)
+- [SRC-NGINX-HTTPS](../sources/registry.md#src-nginx-https)
 - [PHP-FPM runtime](./php-fpm-runtime.md)
 - [Global web security](../core/web-security/README.md)

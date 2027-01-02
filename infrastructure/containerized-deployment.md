@@ -12,13 +12,15 @@ Containers package processes and dependencies while sharing the host kernel. Nam
 
 Use containers to make runtime dependencies and deployment artifacts reproducible. Do not assume that containerization alone makes an application secure, portable, or scalable.
 
+Docker **rootless mode** runs both the daemon and containers inside an unprivileged user namespace, reducing the impact of daemon or container compromises against the host. It carries documented limitations: storage driver requirements (`overlay2` on Linux kernel 5.11+ or `fuse-overlayfs`), restricted AppArmor/checkpoint-restore/overlay-network/SCTP support, unprivileged port `< 1024` binding rules, and `--cap-add` scoping limited to the user namespace—and containers still share the host kernel.
+
 ## 2. Image construction
 
 - Prefer small, maintained base images from trusted publishers.
 - Pin image versions or immutable digests where reproducibility requires it; define a deliberate update process for security fixes.
 - Use multi-stage builds to keep build tools and development dependencies out of runtime images.
-- Exclude secrets, local environment files, VCS metadata, caches, and unrelated files from build context.
-- Run as a non-root user where practical and grant only required capabilities.
+- Exclude secrets, local environment files, VCS metadata, caches, and unrelated files from the build context using `.dockerignore`.
+- Run as a non-root user where practical, drop unneeded Linux capabilities (for example, `--cap-drop=ALL`), and add back only required capabilities.
 - Scan and rebuild images when base layers or application dependencies receive security fixes.
 - Keep build-time and runtime configuration separate.
 
@@ -56,9 +58,9 @@ A successful image build is not evidence that the resulting service is secure, a
 
 ## 8. References
 
-- [Docker build best practices](../sources/registry.md#src-docker-build-best-practices)
-- [Docker volumes](../sources/registry.md#src-docker-volumes)
-- [Docker networking](../sources/registry.md#src-docker-networking)
-- [Docker Engine security](../sources/registry.md#src-docker-security)
-- [Docker rootless mode](../sources/registry.md#src-docker-rootless)
+- [SRC-DOCKER-BUILD-BEST-PRACTICES](../sources/registry.md#src-docker-build-best-practices)
+- [SRC-DOCKER-VOLUMES](../sources/registry.md#src-docker-volumes)
+- [SRC-DOCKER-NETWORKING](../sources/registry.md#src-docker-networking)
+- [SRC-DOCKER-SECURITY](../sources/registry.md#src-docker-security)
+- [SRC-DOCKER-ROOTLESS](../sources/registry.md#src-docker-rootless)
 - [Database engineering](../databases/README.md)
