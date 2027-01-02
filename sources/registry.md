@@ -945,20 +945,32 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Living product documentation; status: current at access
 - **Applicability:** Codex global and repository instruction discovery, nested instruction composition, override files, configurable fallback names, and context limits.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and summarize; do not reproduce substantial documentation text or product assets. Verify exact page notices before reuse.
+- **Reuse:** No open documentation license is stated on the page (reuse permission unknown; subject to OpenAI terms); link and summarize in original language rather than reproducing substantial documentation text or product assets.
 - **Limitations:** Codex-specific behavior. Discovery and precedence must not be generalized to other agent products or API integrations.
 
 ### SRC-GOOGLE-GEMINI-CLI-CONTEXT
 
 - **Title:** Provide context with GEMINI.md files
-- **Publisher:** Google Gemini CLI maintainers
-- **URL:** https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md
-- **Class / type:** C — Maintainer / project authority; official Gemini CLI repository documentation
-- **Version / status:** Living documentation on the repository default branch; status: current at access
-- **Applicability:** Gemini CLI global, workspace, ancestor, and just-in-time context discovery; `@file` imports; configurable context filenames.
+- **Publisher:** Google / Gemini CLI maintainers
+- **URL:** https://geminicli.com/docs/cli/gemini-md/
+- **Class / type:** B — Primary issuing / implementation authority; official Gemini CLI product documentation
+- **Version / status:** Living Gemini CLI documentation (rendered from github.com/google-gemini/gemini-cli default branch); status: current at access
+- **Applicability:** Gemini CLI global, workspace, ancestor, and just-in-time context discovery; `/memory` commands; `@file` imports; configurable context filenames.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and summarize; verify the repository's current license and file-specific notices before reproducing documentation or code.
+- **Reuse:** Official documentation source repository (github.com/google-gemini/gemini-cli) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify file-specific notices before reproducing.
 - **Limitations:** Gemini CLI-specific behavior; exact discovery may depend on configured workspace roots, trusted roots, and settings.
+
+### SRC-GOOGLE-GEMINI-CLI-MEMPORT
+
+- **Title:** Memory Import Processor
+- **Publisher:** Google / Gemini CLI maintainers
+- **URL:** https://geminicli.com/docs/reference/memport/
+- **Class / type:** B — Primary issuing / implementation authority; official Gemini CLI reference documentation
+- **Version / status:** Living Gemini CLI documentation (rendered from github.com/google-gemini/gemini-cli default branch); status: current at access
+- **Applicability:** Gemini CLI `@file` import syntax (relative and absolute paths), nested import depth limit (default 5), circular import detection, `validateImportPath` allowed-directory check, and code-block exclusion.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Official documentation source repository (github.com/google-gemini/gemini-cli) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify file-specific notices before reproducing.
+- **Limitations:** Gemini CLI-specific import processor behavior; other agents must not be assumed to expand `@file` directives.
 
 ### SRC-GITHUB-COPILOT-INSTRUCTIONS
 
@@ -967,10 +979,34 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **URL:** https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions
 - **Class / type:** B — Primary issuing / implementation authority; official GitHub Copilot product documentation
 - **Version / status:** Living GitHub Docs; status: current at access
-- **Applicability:** Repository-wide Copilot instructions, path-specific instructions, and supported agent instruction files including AGENTS.md.
+- **Applicability:** Repository-wide `.github/copilot-instructions.md`, recursive `.github/instructions/**/*.instructions.md` (`applyTo`, optional `excludeAgent`), agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`), repository-level Copilot code review toggle, and PR head-branch loading.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and summarize; GitHub documentation is subject to GitHub's documentation license and notices. Do not assume product logos or third-party assets share the documentation license.
+- **Reuse:** GitHub Docs source repository (github.com/github/docs) licenses documentation content under CC BY 4.0 and code separately under the MIT License (trademarks, logos, and third-party assets separate); prefer linking and original summaries, preserve attribution, and indicate modifications if reproducing.
 - **Limitations:** Support varies by Copilot feature and client. GitHub.com, IDEs, code review, and cloud agent surfaces must not be assumed to behave identically.
+
+### SRC-GITHUB-COPILOT-CUSTOM-INSTRUCTIONS
+
+- **Title:** Custom instructions for GitHub Copilot
+- **Publisher:** GitHub
+- **URL:** https://docs.github.com/en/copilot/concepts/prompting-and-context/custom-instructions
+- **Class / type:** B — Primary issuing / implementation authority; official GitHub Copilot conceptual documentation
+- **Version / status:** Living GitHub Docs; status: current at access
+- **Applicability:** Personal, repository, and organization instruction scopes, surface/client precedence rules (including GitHub.com Chat precedence vs clients that combine files without a general precedence order), PR head-branch loading, and authoring guidance.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** GitHub Docs source repository (github.com/github/docs) licenses documentation content under CC BY 4.0 and code separately under the MIT License (trademarks, logos, and third-party assets separate); prefer linking and original summaries, preserve attribution, and indicate modifications if reproducing.
+- **Limitations:** Documented behavior varies across GitHub.com, IDEs, CLI, and Copilot features and notes non-deterministic model adherence.
+
+### SRC-GITHUB-COPILOT-INSTRUCTIONS-SUPPORT
+
+- **Title:** Support for different types of custom instructions
+- **Publisher:** GitHub
+- **URL:** https://docs.github.com/en/copilot/reference/custom-instructions-support
+- **Class / type:** B — Primary issuing / implementation authority; official GitHub Copilot reference matrix
+- **Version / status:** Living GitHub Docs; status: current at access
+- **Applicability:** Feature-by-client support matrix across GitHub.com, Visual Studio Code, Visual Studio, JetBrains IDEs, Eclipse, Xcode, and Copilot CLI for repository-wide, path-specific, agent (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `REVIEW.md`), personal, and organization instructions.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** GitHub Docs source repository (github.com/github/docs) licenses documentation content under CC BY 4.0 and code separately under the MIT License (trademarks, logos, and third-party assets separate); prefer linking and original summaries, preserve attribution, and indicate modifications if reproducing.
+- **Limitations:** Living feature matrix; support depends on client version, feature, and repository/organization configuration.
 
 ## 3. Maintenance rules
 
