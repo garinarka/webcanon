@@ -52,7 +52,7 @@ Each substantive module should identify:
 - practical implementation guidance with technology-neutral examples where possible;
 - common failure modes and trade-offs;
 - verification methods and limitations;
-- source IDs, exact versions/status, applicability, and reuse constraints;
+- source IDs linking to the [curated source registry](../sources/registry.md) (where exact versions/status, applicability, and reuse constraints are maintained), plus claim-specific applicability or caveats where relevant;
 - related modules and escalation points.
 
 Do not turn every recommendation into a universal mandatory checklist. Select controls according to the project context and risk.
@@ -67,4 +67,5 @@ This is an initial knowledge baseline, not an exhaustive web engineering handboo
 - [Knowledge inheritance and composition](../docs/architecture/knowledge-inheritance.md)
 - [AI agent execution lifecycle](../docs/workflows/agent-execution-lifecycle.md)
 - [Source registry](../sources/registry.md)
+- [Governance overview](../governance/README.md)
 - [QA Control Plane](../quality-assurance/README.md)

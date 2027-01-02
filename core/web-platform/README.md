@@ -33,7 +33,7 @@ The layers interact, but responsibilities should remain understandable. A framew
 
 ## 3. Standards and documentation
 
-Use the WHATWG HTML Living Standard for current HTML semantics and processing behavior. Use relevant W3C specifications for CSS and other platform technologies, while checking each document's status: a Recommendation, Working Draft, Group Note, and community tutorial do not have identical authority.
+Web platform specifications span multiple standards bodies: WHATWG for HTML, DOM, and Fetch; W3C for CSS, ARIA, and WCAG; Ecma/TC39 for ECMAScript; and IETF for HTTP and URI semantics. Check each document's status: a W3C Recommendation, a W3C Group Note (informative/non-normative, such as CSS Snapshot or TAG Web Platform Design Principles), a Working Draft, and a community tutorial do not have identical authority.
 
 MDN is a useful explanatory reference and learning resource, but for normative behavior resolve ambiguity against the responsible specification and browser implementation evidence. Framework documentation is appropriate for framework-specific behavior, not for redefining web platform semantics.
 
@@ -49,11 +49,13 @@ MDN is a useful explanatory reference and learning resource, but for normative b
 
 ## 5. Boundaries
 
-This module does not specify a complete browser compatibility policy, JavaScript language guide, HTTP protocol guide, or framework implementation. Those require separate modules with versioned references.
+This module does not specify a complete browser compatibility policy, JavaScript language guide, HTTP protocol guide, or framework implementation. Those require separate modules with versioned references. For element-level markup and document structure guidance, see [Semantic HTML and document structure](./semantic-html.md).
 
 ## 6. References
 
+- [Semantic HTML and document structure](./semantic-html.md)
 - [SRC-WHATWG-HTML](../../sources/registry.md#src-whatwg-html)
 - [SRC-W3C-WEB-STANDARDS](../../sources/registry.md#src-w3c-web-standards)
 - [SRC-MDN-HTML-SEMANTICS](../../sources/registry.md#src-mdn-html-semantics)
-- [SRC-W3C-CSS-SNAPSHOT-2025](../../sources/registry.md#src-w3c-css-snapshot-2025)
+- [SRC-W3C-CSS-SNAPSHOT-2026](../../sources/registry.md#src-w3c-css-snapshot-2026)
+- [SRC-W3C-DESIGN-PRINCIPLES](../../sources/registry.md#src-w3c-design-principles)
