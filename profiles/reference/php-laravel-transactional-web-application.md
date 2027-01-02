@@ -38,7 +38,7 @@ Do not apply unchanged to static sites, read-only content sites, CLI-only tools,
 |---|---|---|---|
 | Global foundation | `core/` modules relevant to the task | Cross-cutting web platform, accessibility, UX, performance, SEO, and security concerns | Actual user-facing and web capabilities |
 | Language | [PHP language knowledge](../../languages/php/README.md) | PHP semantics, runtime and language-version constraints | `composer.json`, `composer.lock`, deployed PHP runtime |
-| Framework | [Laravel framework knowledge](../../frameworks/laravel/README.md) | Laravel conventions, lifecycle, security and framework APIs | `composer.lock`, Laravel application files and runtime |
+| Framework | [Laravel framework knowledge](../../frameworks/php/laravel/README.md) | Laravel conventions, lifecycle, security and framework APIs | `composer.lock`, Laravel application files and runtime |
 | Domain | [Transactional web application](../../specialized-domains/transactional-web-application/README.md) | State transitions, invariants, idempotency, concurrency and external effects | Confirmed business workflows |
 | QA | [QA Control Plane](../../quality-assurance/README.md) | Trace requirements to risk-proportionate verification evidence | Requirements, criticality and release scope |
 | Governance | [Source verification policy](../../governance/source-verification-policy.md) and [conflict resolution policy](../../governance/conflict-resolution-policy.md) | Source freshness, version applicability and conflict handling | Any guidance selected for the task |
