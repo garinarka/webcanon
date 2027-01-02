@@ -2,6 +2,7 @@
 
 - Status: Proposed
 - Maturity: `in-progress` (version and operational baseline; deeper administration guidance pending)
+- Scope: PostgreSQL 19.x lifecycle, MVCC, isolation, constraints, indexing, authentication, and backup/recovery
 - Engine: PostgreSQL
 - Documentation track: PostgreSQL 19
 - Last reviewed: 2027-01-02
@@ -26,9 +27,9 @@ A CHECK constraint should express a row-level invariant based on immutable behav
 
 ## 4. Transactions and isolation
 
-PostgreSQL's default isolation level is READ COMMITTED. Each command obtains a snapshot that includes transactions committed before that command begins; successive commands within the same transaction may therefore observe different committed data.
+PostgreSQL's default isolation level is READ COMMITTED. Each command obtains a snapshot that includes transactions committed before that command begins; successive commands within the same transaction may therefore observe different committed data. In PostgreSQL, READ UNCOMMITTED behaves identically to READ COMMITTED (dirty reads cannot occur).
 
-REPEATABLE READ uses a stable transaction snapshot and prevents phantom reads in PostgreSQL, but it can still permit serialization anomalies. SERIALIZABLE detects executions that cannot be reconciled with a serial order and may abort transactions with serialization failures. Applications using SERIALIZABLE must be prepared to retry the complete transaction safely.
+REPEATABLE READ uses a stable transaction snapshot and prevents phantom reads in PostgreSQL, but it can still permit serialization anomalies and can abort with a serialization/concurrent-update error (`SQLSTATE 40001`). SERIALIZABLE detects executions that cannot be reconciled with a serial order and may also abort transactions with serialization failures (`SQLSTATE 40001`). Applications using either REPEATABLE READ or SERIALIZABLE must be prepared to retry the complete transaction safely.
 
 Sequence changes are not rolled back with the transaction that called nextval(). Do not assume every database-side effect is transactional.
 
@@ -36,11 +37,11 @@ Sequence changes are not rolled back with the transaction that called nextval().
 
 PostgreSQL supports B-tree, Hash, GiST, SP-GiST, GIN, and BRIN index methods. Index choice depends on operator support, data distribution, query shape, and write cost. Use EXPLAIN and, when safe, EXPLAIN ANALYZE on representative data.
 
-CREATE INDEX CONCURRENTLY can reduce write blocking during index creation, but it performs additional work, takes longer, and has operational caveats. It cannot simply be treated as an ordinary transactional migration step; review PostgreSQL's command restrictions and migration-tool behavior.
+CREATE INDEX CONCURRENTLY can reduce write blocking during index creation, but it performs additional work, takes longer, and has operational caveats: it cannot run inside a transaction block, and a failed build leaves an `INVALID` index that still incurs write overhead until dropped or rebuilt (for example, via `REINDEX INDEX CONCURRENTLY`). Review PostgreSQL's command restrictions and migration-tool behavior before using it.
 
 ## 6. Authentication and privileges
 
-PostgreSQL client authentication is controlled through pg_hba.conf rules and related configuration. Use explicit, narrow host/database/user matching and modern authentication methods appropriate to the environment. Avoid trust authentication and unencrypted password authentication across untrusted networks.
+PostgreSQL client authentication is controlled through `pg_hba.conf` rules and related configuration, evaluated top-to-bottom where the first matching record wins with no fall-through. Use explicit, narrow host/database/user matching and prefer `scram-sha-256` over legacy `md5`, `password`, or `trust` authentication. Avoid unencrypted password authentication across untrusted networks.
 
 Separate application roles from owner, superuser, migration, and backup roles. Grant only the required database, schema, table, sequence, and function privileges. Restrict server network exposure and use TLS when traffic crosses an untrusted network.
 
@@ -62,10 +63,11 @@ For PITR, a base backup must be combined with the required WAL archive. Verify b
 
 ## 9. References
 
-- [PostgreSQL 19 documentation](../../sources/registry.md#src-postgresql-19-docs)
-- [Versioning policy](../../sources/registry.md#src-postgresql-versioning)
-- [Transaction isolation](../../sources/registry.md#src-postgresql-19-isolation)
-- [Constraints](../../sources/registry.md#src-postgresql-19-constraints)
-- [Indexes](../../sources/registry.md#src-postgresql-19-indexes)
-- [Backup and restore](../../sources/registry.md#src-postgresql-19-backup)
-- [Client authentication](../../sources/registry.md#src-postgresql-19-auth)
+- [SRC-POSTGRESQL-19-DOCS](../../sources/registry.md#src-postgresql-19-docs)
+- [SRC-POSTGRESQL-VERSIONING](../../sources/registry.md#src-postgresql-versioning)
+- [SRC-POSTGRESQL-19-TRANSACTIONS](../../sources/registry.md#src-postgresql-19-transactions)
+- [SRC-POSTGRESQL-19-ISOLATION](../../sources/registry.md#src-postgresql-19-isolation)
+- [SRC-POSTGRESQL-19-CONSTRAINTS](../../sources/registry.md#src-postgresql-19-constraints)
+- [SRC-POSTGRESQL-19-INDEXES](../../sources/registry.md#src-postgresql-19-indexes)
+- [SRC-POSTGRESQL-19-BACKUP](../../sources/registry.md#src-postgresql-19-backup)
+- [SRC-POSTGRESQL-19-AUTH](../../sources/registry.md#src-postgresql-19-auth)

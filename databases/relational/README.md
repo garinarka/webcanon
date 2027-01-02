@@ -71,9 +71,10 @@ Use [PostgreSQL](../postgresql/README.md) and [MySQL](../mysql/README.md) module
 
 ## 8. References
 
-- [PostgreSQL 19 documentation](../../sources/registry.md#src-postgresql-19-docs)
-- [PostgreSQL transaction isolation](../../sources/registry.md#src-postgresql-19-isolation)
-- [PostgreSQL constraints](../../sources/registry.md#src-postgresql-19-constraints)
-- [MySQL 8.4 InnoDB](../../sources/registry.md#src-mysql-84-innodb)
-- [MySQL 8.4 transaction isolation](../../sources/registry.md#src-mysql-84-isolation)
+- [SRC-POSTGRESQL-19-DOCS](../../sources/registry.md#src-postgresql-19-docs)
+- [SRC-POSTGRESQL-19-TRANSACTIONS](../../sources/registry.md#src-postgresql-19-transactions)
+- [SRC-POSTGRESQL-19-ISOLATION](../../sources/registry.md#src-postgresql-19-isolation)
+- [SRC-POSTGRESQL-19-CONSTRAINTS](../../sources/registry.md#src-postgresql-19-constraints)
+- [SRC-MYSQL-84-INNODB](../../sources/registry.md#src-mysql-84-innodb)
+- [SRC-MYSQL-84-ISOLATION](../../sources/registry.md#src-mysql-84-isolation)
 - [QA Control Plane](../../quality-assurance/README.md)
