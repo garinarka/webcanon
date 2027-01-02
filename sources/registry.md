@@ -1008,6 +1008,42 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** GitHub Docs source repository (github.com/github/docs) licenses documentation content under CC BY 4.0 and code separately under the MIT License (trademarks, logos, and third-party assets separate); prefer linking and original summaries, preserve attribution, and indicate modifications if reproducing.
 - **Limitations:** Living feature matrix; support depends on client version, feature, and repository/organization configuration.
 
+### SRC-AGENT-SKILLS-SPEC
+
+- **Title:** Agent Skills Specification
+- **Publisher:** Agent Skills maintainers
+- **URL:** https://agentskills.io/specification
+- **Class / type:** B — Primary issuing / implementation authority; open format specification
+- **Version / status:** Living specification; status: current at access
+- **Applicability:** Skill directory structure, SKILL.md YAML frontmatter, required and optional metadata, optional resource directories, progressive disclosure, and file-reference conventions.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** The official specification repository (github.com/agentskills/agentskills) is licensed under Apache License 2.0; verify exact notices for any material reproduced from the repository. WebCanon links to the specification and writes original workflow instructions.
+- **Limitations:** The format does not guarantee that a particular agent client supports skill discovery, activation, resource loading, or every optional field.
+
+### SRC-AGENT-SKILLS-REF
+
+- **Title:** skills-ref Reference Library
+- **Publisher:** Agent Skills maintainers
+- **URL:** https://github.com/agentskills/agentskills/tree/main/skills-ref
+- **Class / type:** C — Maintainer / project authority; reference validation library for the Agent Skills specification
+- **Version / status:** Living reference implementation; status: current at access
+- **Applicability:** CLI validation with `skills-ref validate`, reading skill properties, and generating prompt metadata from skill directories.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Apache License 2.0. The upstream README explicitly describes the library as intended for demonstration purposes and not production use.
+- **Limitations:** A successful validator run would provide format feedback only; it would not establish semantic quality, client compatibility, security, or correct use of canonical knowledge. This tool has not been run in the current phase.
+
+### SRC-VERCEL-SKILLS-CLI
+
+- **Title:** Skills CLI
+- **Publisher:** Vercel
+- **URL:** https://github.com/vercel-labs/skills
+- **Class / type:** B — Primary issuing / implementation authority; open-source Skills CLI
+- **Version / status:** Living open-source CLI; status: current at access
+- **Applicability:** Discovering, installing, using, listing, updating, and removing Agent Skills from repositories, URLs, and local paths; supported agent targets and lockfile behavior.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** The upstream repository declares the MIT License; review bundled dependencies and third-party assets separately.
+- **Limitations:** CLI behavior, supported agents, Node.js requirements, and lockfile semantics can change. WebCanon has not installed or invoked the CLI in this phase; distribution and installation remain a later project phase.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
@@ -1030,40 +1066,3 @@ The registry is manually maintained. No crawler, freshness monitor, license dete
 - [Conflict resolution policy](../governance/conflict-resolution-policy.md)
 - [Licensing and reuse policy](../governance/licensing-policy.md)
 - [ADR 0003: Establish Source Governance and Provenance](../docs/decisions/0003-source-governance-and-provenance.md)
-
-
-### SRC-AGENT-SKILLS-SPEC
-
-- **Title:** Agent Skills Specification
-- **Publisher:** Agent Skills maintainers
-- **URL:** https://agentskills.io/specification
-- **Class / type:** B — Primary specification authority; open format specification
-- **Version / status:** Living specification; status: current at access
-- **Applicability:** Skill directory structure, SKILL.md YAML frontmatter, required and optional metadata, optional resource directories, progressive disclosure, and file-reference conventions.
-- **Access date / state:** 2027-01-02 / \`verified\`
-- **Reuse:** The official specification repository (github.com/agentskills/agentskills) is licensed under Apache License 2.0; verify exact notices for any material reproduced from the repository. WebCanon links to the specification and writes original workflow instructions.
-- **Limitations:** The format does not guarantee that a particular agent client supports skill discovery, activation, resource loading, or every optional field.
-
-### SRC-AGENT-SKILLS-REF
-
-- **Title:** skills-ref Reference Library
-- **Publisher:** Agent Skills maintainers
-- **URL:** https://github.com/agentskills/agentskills/tree/main/skills-ref
-- **Class / type:** C — Maintainer implementation/reference tool for the Agent Skills specification
-- **Version / status:** Living reference implementation; status: current at access
-- **Applicability:** CLI validation with \`skills-ref validate\`, reading skill properties, and generating prompt metadata from skill directories.
-- **Access date / state:** 2027-01-02 / \`verified\`
-- **Reuse:** Apache License 2.0. The upstream README explicitly describes the library as intended for demonstration purposes and not production use.
-- **Limitations:** A successful validator run would provide format feedback only; it would not establish semantic quality, client compatibility, security, or correct use of canonical knowledge. This tool has not been run in the current phase.
-
-### SRC-VERCEL-SKILLS-CLI
-
-- **Title:** Skills CLI
-- **Publisher:** Vercel
-- **URL:** https://github.com/vercel-labs/skills
-- **Class / type:** B — Primary implementation authority for the Vercel Skills CLI
-- **Version / status:** Living open-source CLI; status: current at access
-- **Applicability:** Discovering, installing, using, listing, updating, and removing Agent Skills from repositories, URLs, and local paths; supported agent targets and lockfile behavior.
-- **Access date / state:** 2027-01-02 / \`verified\`
-- **Reuse:** The upstream repository declares the MIT License; review bundled dependencies and third-party assets separately.
-- **Limitations:** CLI behavior, supported agents, Node.js requirements, and lockfile semantics can change. WebCanon has not installed or invoked the CLI in this phase; distribution and installation remain a later project phase.
