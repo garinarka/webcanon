@@ -11,6 +11,7 @@ WebCanon is an evidence-based, modular Web Engineering Knowledge System for AI c
 - [Knowledge inheritance and composition](./docs/architecture/knowledge-inheritance.md) and [profile composition](./docs/architecture/profile-composition.md) when selecting or changing knowledge modules.
 - [Source authority](./governance/source-authority-matrix.md), [source verification](./governance/source-verification-policy.md), [conflict resolution](./governance/conflict-resolution-policy.md), and [licensing](./governance/licensing-policy.md) when adding or changing sourced guidance.
 - [QA Control Plane](./quality-assurance/README.md) when making quality, verification, or compliance claims.
+- [AI Agent Integration](./docs/agent-integration/README.md) when changing agent instruction adapters, compatibility notes, or context trust boundaries.
 
 Read the specific canonical modules relevant to the change. Do not load or duplicate the entire repository by default.
 

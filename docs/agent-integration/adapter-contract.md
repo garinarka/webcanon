@@ -41,7 +41,7 @@ Agent products differ in:
 
 Use the [Agent Compatibility Matrix](./compatibility-matrix.md) as a dated snapshot, not a permanent guarantee. The agent's current official documentation and actual installed version control runtime behavior.
 
-WebCanon defines no universal precedence algorithm across agents. If an agent loads multiple files, follow its documented behavior. If the resulting instructions conflict materially, surface the conflict rather than assuming that the last file or the most specific file always wins.
+WebCanon defines no universal precedence algorithm across agents. If an agent loads multiple files, follow its documented behavior. Because multiple root adapters coexist (`AGENTS.md`, `GEMINI.md`, `.github/copilot-instructions.md`), agents recognizing more than one filename may load multiple adapters simultaneously, so adapters must remain concise and non-contradictory. If the resulting instructions conflict materially, surface the conflict rather than assuming that the last file or the most specific file always wins.
 
 ## 4. Instruction authoring principles
 
