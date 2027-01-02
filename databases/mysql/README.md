@@ -8,7 +8,7 @@
 
 ## 1. Version policy
 
-This module uses MySQL 8.4 LTS as a conservative, long-term-support documentation track. It does not claim that 8.4 is the newest MySQL release. Resolve the exact server version and support channel from the deployed product and vendor lifecycle information before applying operational recommendations.
+This module uses MySQL 8.4 LTS as a conservative, long-term-support documentation track, not as the newest release line. MySQL's release policy distinguishes LTS from Innovation releases; the current release numbering and preferred LTS line may evolve independently of this pinned 8.4 documentation baseline. Resolve the exact server version and support channel from the deployed product and [official release policy](../../sources/registry.md#src-mysql-releases) before applying operational recommendations.
 
 MySQL behavior depends on server version, edition, configuration, storage engine, client, and replication topology. The statements below explicitly identify InnoDB behavior where relevant.
 
