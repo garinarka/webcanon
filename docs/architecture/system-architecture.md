@@ -31,7 +31,7 @@ The architecture is organized into these logical layers:
 | Architecture and domain knowledge | Reusable architecture patterns and domain-specific constraints | `architecture-patterns/`, `specialized-domains/` |
 | Governance and assurance | Source authority, version rules, conflict resolution, quality gates, evidence | `governance/`, `quality-assurance/`, `secure-engineering/` |
 | Composition | Technology and project profiles that select modules | `profiles/` |
-| Agent interface | Adapter surfaces (instructions and installable skill packages) over canonical knowledge per ADR 0002 | `AGENTS.md`, `skills/` |
+| Agent interface | Agent-specific instruction adapters and installable skill packages over canonical knowledge per ADR 0002 | `AGENTS.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `skills/` |
 | Distribution and tooling | Detection, resolution, packaging, validation, and installation tools | `packages/`, `tools/` |
 | Documentation and evidence | `docs/` (architecture records, workflows, ADRs), `sources/` (curated source registry and references), and optional `research/` (empirical studies or benchmarks introduced only when warranted) | `docs/`, `sources/`, `research/` |
 
@@ -75,7 +75,7 @@ Profiles declare the modules a project needs. A future resolver will combine inh
 
 ### 5.4 Agent integration
 
-Agent-facing files and skills expose selected knowledge through supported conventions. Per [ADR 0002](../decisions/0002-canonical-knowledge-and-agent-adapters.md), they are adapters over the canonical knowledge, not an alternative source of truth.
+Agent-facing files and skills expose selected knowledge through supported conventions. The initial repository instruction adapters and their documented limitations are described in [AI Agent Integration](../agent-integration/README.md). Per [ADR 0002](../decisions/0002-canonical-knowledge-and-agent-adapters.md), they are adapters over the canonical knowledge, not an alternative source of truth.
 
 ### 5.5 Tooling
 
