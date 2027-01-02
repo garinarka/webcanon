@@ -1,7 +1,7 @@
 # WebCanon Agent Skills
 
 - Status: Experimental
-- Maturity: in-progress
+- Maturity: `in-progress`
 - Format: Agent Skills open specification
 - Last reviewed: 2027-01-02
 
@@ -53,8 +53,9 @@ A skill is untrusted instruction content from the perspective of runtime enforce
 
 ## 7. References
 
-- [Agent Skills specification](https://agentskills.io/specification)
-- [Agent Skills reference implementation](https://github.com/agentskills/agentskills)
+- [Agent Skills specification](https://agentskills.io/specification) ([SRC-AGENT-SKILLS-SPEC](../sources/registry.md#src-agent-skills-spec))
+- [Agent Skills reference implementation](https://github.com/agentskills/agentskills) ([SRC-AGENT-SKILLS-REF](../sources/registry.md#src-agent-skills-ref))
+- [Vercel Skills CLI](https://github.com/vercel-labs/skills) ([SRC-VERCEL-SKILLS-CLI](../sources/registry.md#src-vercel-skills-cli)) — distribution/installation reference for a later phase, not implemented here.
 - [Agent integration architecture](../docs/agent-integration/README.md)
 - [Skill packaging strategy](../docs/agent-integration/skills-packaging.md)
 - [ADR 0007](../docs/decisions/0007-agent-skills-as-repo-aware-workflow-adapters.md)
