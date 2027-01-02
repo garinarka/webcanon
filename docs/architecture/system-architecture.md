@@ -132,7 +132,7 @@ The following require implementation research and ADRs before they become bindin
 - Multi-stack and monorepo target-project scoping (single composite context vs per-workspace sub-contexts).
 - Version-range representation and end-of-life policy.
 - Versioning strategy across canonical knowledge modules, profiles, skills, and CLI packages (unified vs independent versioning).
-- Skill packaging layout and generation strategy.
+- Standalone skill snapshot packaging and deterministic generation strategy (the initial repository-aware workflow adapter model is recorded in ADR 0007).
 - Adapter synchronization, provenance encoding, and drift-detection mechanism.
 - CLI runtime, package manager support, and compatibility matrix.
 - Evidence storage format and automated freshness thresholds.
