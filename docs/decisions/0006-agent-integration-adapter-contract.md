@@ -44,6 +44,7 @@ Document the discovery and compatibility behavior in `docs/agent-integration/`. 
 - Documentation support does not prove runtime loading or model adherence.
 - Some agent surfaces may require configuration or additional integration work.
 - Manual drift review remains necessary until deterministic validation tooling exists.
+- Coexisting root adapters (`AGENTS.md`, `GEMINI.md`, `.github/copilot-instructions.md`) can be loaded simultaneously by surfaces that recognize multiple filenames (such as some GitHub Copilot surfaces), adding modest context overhead and requiring non-contradictory wording.
 
 ## Guardrails
 
@@ -67,6 +68,10 @@ Rejected because copies drift and create competing sources of truth.
 ### Introduce Agent Skills immediately
 
 Deferred to the dedicated packaging phase. Skills provide reusable task capabilities, not a universal replacement for repository-level working agreements.
+
+### Use symlinks or build-time generation for adapters
+
+Rejected or deferred: symlinks behave inconsistently across Windows, Git settings, web UIs, and agent file loaders, and `.github/copilot-instructions.md` lives in a subdirectory requiring different relative link paths. Build-time generation is premature before runtime compatibility testing and tooling phases define requirements.
 
 ## Revisit triggers
 
