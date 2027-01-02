@@ -936,6 +936,42 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** AWS documentation prose is licensed under CC BY-SA 4.0 and code samples separately under MIT-0; trademarks and third-party assets remain separate. Adapting or redistributing prose triggers CC BY-SA 4.0 ShareAlike obligations—prefer linking and original summaries and verify exact page notices before reproducing.
 - **Limitations:** Example folder structures are illustrative and Class E (not normative authority) for general vendor-neutral architecture decisions; validate abstraction cost and framework conventions.
 
+### SRC-OPENAI-CODEX-AGENTS
+
+- **Title:** Custom instructions with AGENTS.md
+- **Publisher:** OpenAI
+- **URL:** https://learn.chatgpt.com/docs/agent-configuration/agents-md
+- **Class / type:** B — Primary issuing / implementation authority; official Codex product documentation
+- **Version / status:** Living product documentation; status: current at access
+- **Applicability:** Codex global and repository instruction discovery, nested instruction composition, override files, configurable fallback names, and context limits.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Link and summarize; do not reproduce substantial documentation text or product assets. Verify exact page notices before reuse.
+- **Limitations:** Codex-specific behavior. Discovery and precedence must not be generalized to other agent products or API integrations.
+
+### SRC-GOOGLE-GEMINI-CLI-CONTEXT
+
+- **Title:** Provide context with GEMINI.md files
+- **Publisher:** Google Gemini CLI maintainers
+- **URL:** https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/gemini-md.md
+- **Class / type:** C — Maintainer / project authority; official Gemini CLI repository documentation
+- **Version / status:** Living documentation on the repository default branch; status: current at access
+- **Applicability:** Gemini CLI global, workspace, ancestor, and just-in-time context discovery; `@file` imports; configurable context filenames.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Link and summarize; verify the repository's current license and file-specific notices before reproducing documentation or code.
+- **Limitations:** Gemini CLI-specific behavior; exact discovery may depend on configured workspace roots, trusted roots, and settings.
+
+### SRC-GITHUB-COPILOT-INSTRUCTIONS
+
+- **Title:** Adding repository custom instructions for GitHub Copilot
+- **Publisher:** GitHub
+- **URL:** https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions
+- **Class / type:** B — Primary issuing / implementation authority; official GitHub Copilot product documentation
+- **Version / status:** Living GitHub Docs; status: current at access
+- **Applicability:** Repository-wide Copilot instructions, path-specific instructions, and supported agent instruction files including AGENTS.md.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Link and summarize; GitHub documentation is subject to GitHub's documentation license and notices. Do not assume product logos or third-party assets share the documentation license.
+- **Limitations:** Support varies by Copilot feature and client. GitHub.com, IDEs, code review, and cloud agent surfaces must not be assumed to behave identically.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
