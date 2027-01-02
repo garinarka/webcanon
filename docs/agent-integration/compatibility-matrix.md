@@ -59,7 +59,7 @@ Do not infer that GitHub.com, VS Code, Visual Studio, JetBrains, Xcode, Eclipse,
 
 Claude Code, Cursor, Windsurf, Cline, Antigravity, and other agents are not included in this initial compatibility claim. They may be considered in a later review after their current official discovery behavior and actual test environments are established.
 
-Agent Skills format compatibility is a separate concern and belongs to the packaging phase; support for an instruction file does not prove support for Agent Skills features.
+Agent Skills format compatibility is tracked separately in [Agent Skills packaging strategy](./skills-packaging.md) and the [skills catalog](../../skills/README.md); support for a repository instruction file does not prove support for Agent Skills discovery, activation, or resource loading, which remain runtime-untested.
 
 ## 5. Verification requirements for future claims
 
