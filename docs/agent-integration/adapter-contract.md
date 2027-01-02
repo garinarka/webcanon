@@ -68,4 +68,4 @@ A future generator or drift checker may automate deterministic checks, but neith
 
 ## 6. Non-goals
 
-This contract does not define Agent Skills metadata, skill activation, executable scripts, package installation, MCP tool permissions, or a machine-readable adapter manifest. Those require separate designs and validation.
+This contract covers repository instruction adapters and does not define Agent Skills packaging (see [Agent Skills packaging strategy](./skills-packaging.md) and [ADR 0007](../decisions/0007-agent-skills-as-repo-aware-workflow-adapters.md)), executable scripts, package installation, MCP tool permissions, or a machine-readable adapter manifest. Those require separate designs and validation.

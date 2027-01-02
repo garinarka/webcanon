@@ -1,13 +1,13 @@
 # AI Agent Integration
 
 - Status: Proposed
-- Maturity: `in-progress` (initial repository instruction adapters; runtime compatibility testing pending)
+- Maturity: `in-progress` (repository instruction adapters and initial Agent Skills packages; runtime testing pending)
 - Scope: Agent discovery surfaces, repository instruction adapters, context boundaries, and integration governance
 - Last reviewed: 2027-01-02
 
 ## 1. Purpose
 
-This layer exposes WebCanon's canonical knowledge and repository working agreements through agent-supported instruction mechanisms. It is an adapter layer, not a second knowledge base.
+This layer exposes WebCanon's canonical knowledge and repository working agreements through agent-supported instruction and skill mechanisms. Both are adapters, not a second knowledge base.
 
 The design follows [ADR 0002](../decisions/0002-canonical-knowledge-and-agent-adapters.md): canonical knowledge remains agent-neutral; adapters are concise, replaceable interfaces.
 
@@ -19,7 +19,7 @@ The design follows [ADR 0002](../decisions/0002-canonical-knowledge-and-agent-ad
 | Gemini CLI | [`GEMINI.md`](../../GEMINI.md) | Gemini CLI context discovery; imports shared AGENTS.md |
 | GitHub Copilot | [`.github/copilot-instructions.md`](../../.github/copilot-instructions.md) | Copilot repository-wide custom instructions |
 
-The adapters point to shared working agreements and canonical documents. They do not package engineering skills or implement a knowledge resolver.
+The instruction adapters point to shared working agreements. Initial task-oriented Agent Skills are maintained separately in the [skills catalog](../../skills/README.md) and follow the [packaging strategy](./skills-packaging.md). Neither layer replaces canonical knowledge or implements a knowledge resolver.
 
 ## 3. Integration contract
 
@@ -44,23 +44,25 @@ See [Security and Trust Boundaries](./security-and-trust-boundaries.md).
 
 ## 5. Scope boundaries
 
-This phase introduces repository instruction adapters and their governance. It does not:
-- create Agent Skills packages or `SKILL.md` files;
+The repository now contains initial Agent Skills workflow adapters. This phase does not:
 - install or distribute skills through the Vercel Skills CLI;
-- implement technology detection, profile resolution, or package generation;
+- implement technology detection, profile resolution, or generated standalone knowledge snapshots;
 - claim runtime compatibility based solely on documentation;
 - create agent-specific MCP servers, plugins, or tool permissions.
 
-Agent Skills packaging and distribution remain separate later phases.
+Standalone skill packaging, installation, and distribution remain separate later phases.
 
 ## 6. Current status and limitations
 
-The repository now contains adapters for Codex-compatible AGENTS.md discovery, Gemini CLI, and GitHub Copilot. Their documented discovery mechanisms have been researched against official documentation. No live agent runtime matrix has been executed as part of this documentation change; therefore the adapters are documented but not runtime-verified.
+The repository contains repository instruction adapters for Codex-compatible AGENTS.md discovery, Gemini CLI, and GitHub Copilot, plus five experimental Agent Skills workflow adapters. Instruction discovery and skill format are documented against their respective official sources. No live agent instruction or skill activation runtime matrix has been executed; all current integrations remain runtime-unverified.
 
 ## 7. Related documents
 
 - [System architecture](../architecture/system-architecture.md)
 - [ADR 0002: Canonical knowledge and agent adapters](../decisions/0002-canonical-knowledge-and-agent-adapters.md)
 - [ADR 0006: Establish repository agent integration adapters](../decisions/0006-agent-integration-adapter-contract.md)
+- [Agent Skills packaging strategy](./skills-packaging.md)
+- [ADR 0007: Use repository-aware Agent Skills](../decisions/0007-agent-skills-as-repo-aware-workflow-adapters.md)
+- [Skills catalog](../../skills/README.md)
 - [Agent execution lifecycle](../workflows/agent-execution-lifecycle.md)
 - [Source registry](../../sources/registry.md)

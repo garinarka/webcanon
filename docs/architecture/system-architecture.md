@@ -35,7 +35,7 @@ The architecture is organized into these logical layers:
 | Distribution and tooling | Detection, resolution, packaging, validation, and installation tools | `packages/`, `tools/` |
 | Documentation and evidence | `docs/` (architecture records, workflows, ADRs), `sources/` (curated source registry and references), and optional `research/` (empirical studies or benchmarks introduced only when warranted) | `docs/`, `sources/`, `research/` |
 
-These locations are architectural boundaries, not a requirement to create every directory or file immediately. A directory should be introduced when it has meaningful content and an owner/responsibility; for example, `skills/` and `research/` are planned boundaries not yet materialized, consistent with [ADR 0001](../decisions/0001-modular-monorepo.md).
+These locations are architectural boundaries, not a requirement to create every directory or file immediately. A directory should be introduced when it has meaningful content and an owner/responsibility; for example, `research/` remains an optional boundary not yet materialized, consistent with [ADR 0001](../decisions/0001-modular-monorepo.md).
 
 ## 4. High-level relationship
 
@@ -132,7 +132,7 @@ The following require implementation research and ADRs before they become bindin
 - Multi-stack and monorepo target-project scoping (single composite context vs per-workspace sub-contexts).
 - Version-range representation and end-of-life policy.
 - Versioning strategy across canonical knowledge modules, profiles, skills, and CLI packages (unified vs independent versioning).
-- Skill packaging layout and generation strategy.
+- Standalone skill snapshot packaging and deterministic generation strategy (the initial repository-aware workflow adapter model is recorded in ADR 0007).
 - Adapter synchronization, provenance encoding, and drift-detection mechanism.
 - CLI runtime, package manager support, and compatibility matrix.
 - Evidence storage format and automated freshness thresholds.

@@ -12,6 +12,7 @@ WebCanon is an evidence-based, modular Web Engineering Knowledge System for AI c
 - [Source authority](./governance/source-authority-matrix.md), [source verification](./governance/source-verification-policy.md), [conflict resolution](./governance/conflict-resolution-policy.md), and [licensing](./governance/licensing-policy.md) when adding or changing sourced guidance.
 - [QA Control Plane](./quality-assurance/README.md) when making quality, verification, or compliance claims.
 - [AI Agent Integration](./docs/agent-integration/README.md) when changing agent instruction adapters, compatibility notes, or context trust boundaries.
+- [Agent Skills packaging strategy](./docs/agent-integration/skills-packaging.md) and [skills catalog](./skills/README.md) when adding or changing skill packages.
 
 Read the specific canonical modules relevant to the change. Do not load or duplicate the entire repository by default.
 
