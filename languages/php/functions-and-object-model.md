@@ -9,7 +9,7 @@
 
 Functions define reusable behavior with explicit inputs and outputs. Prefer parameter and return declarations when they accurately express the contract. Use parameter names and defaults that make call sites understandable; do not use defaults to conceal invalid or missing domain data.
 
-Closures are objects that can capture variables from their surrounding scope. Be explicit about by-value and by-reference captures because reference capture allows mutation to escape the closure boundary. Arrow functions capture variables by value automatically.
+Closures are objects that can capture variables from their surrounding scope. Be explicit about by-value and by-reference captures because reference capture allows mutation to escape the closure boundary. Arrow functions (`fn(...) => ...`) are single-expression closures that automatically capture variables used in the expression by value.
 
 First-class callables and callable values are useful for composition and callbacks, but a callable's existence does not establish that it is safe, authorized, or appropriate to invoke.
 
@@ -19,7 +19,7 @@ Use classes when object identity, encapsulated state, or behavior is useful. Use
 
 Constructor property promotion, visibility, readonly properties, abstract classes, and late static binding have specific runtime semantics and version constraints. Check the target version before using newer syntax.
 
-A `readonly` declaration constrains property reassignment; it does not automatically make every referenced object deeply immutable. Do not equate readonly with deep immutability.
+A `readonly` declaration constrains property reassignment; it does not automatically make every referenced object deeply immutable. Do not equate readonly with deep immutability. Check version-specific `readonly` semantics as well: PHP 8.4 changed `readonly` properties from implicitly `private(set)` to implicitly `protected(set)`, and PHP 8.6 allows default values on `readonly` properties (the default counts as initialization, so the property cannot be reassigned in the constructor).
 
 ## 3. Traits
 
@@ -27,7 +27,7 @@ Traits provide horizontal code reuse across classes. They are not a substitute f
 
 ## 4. Enumerations
 
-Enums define a closed set of named values. PHP supports pure enums and backed enums; backed enum values have explicit scalar backing values. Use enums when the domain is genuinely a finite set, and validate external scalar input before resolving it to an enum case.
+Enums define a closed set of named values. PHP supports pure enums and backed enums; backed enums support only `int` or `string` backing types (not `float` or `bool`) with unique backing values per case. Use enums when the domain is genuinely a finite set, and validate external scalar input before resolving it to an enum case—distinguishing `from()` (throws `ValueError` on invalid input) from `tryFrom()` (returns `null`).
 
 ## 5. Attributes and reflection
 
@@ -57,4 +57,5 @@ Test public contracts, inheritance and interface compatibility, trait conflict b
 - [SRC-PHP-86-MIGRATION](../../sources/registry.md#src-php-86-migration)
 - [Type system](./type-system.md)
 - [Runtime and versioning](./runtime-and-versioning.md)
+- [Version compatibility](./version-compatibility.md)
 - [Verification](./verification.md)

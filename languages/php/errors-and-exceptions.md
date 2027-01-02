@@ -38,9 +38,9 @@ Do not equate all displayed PHP diagnostics with thrown exceptions. Error report
 
 ## 4. Error handlers and suppression
 
-A custom error handler can convert selected reported errors into exceptions, but it does not intercept every error category or every failure mode. Check the manual's documented behavior and respect the current error-reporting configuration.
+A custom error handler registered with `set_error_handler()` can convert selected reported errors into exceptions (commonly `ErrorException`), and previous handlers can be restored with `restore_error_handler()`. It cannot intercept `E_ERROR`, `E_PARSE`, `E_CORE_ERROR`, `E_CORE_WARNING`, `E_COMPILE_ERROR`, `E_COMPILE_WARNING`, or pre-execution errors (such as errors before script execution begins). Respect the current error-reporting configuration and restore scoped handlers reliably.
 
-Avoid the error-control operator `@` as a routine substitute for handling expected failures. Suppression can hide useful diagnostics and make production defects harder to observe. Where an operation can fail normally, inspect its return value or use an API with an explicit failure contract.
+Avoid the error-control operator `@` as a routine substitute for handling expected failures. Suppression can hide useful diagnostics and make production defects harder to observe. Note a critical PHP 8.0+ behavior change: `@` no longer silences fatal errors, and inside a custom error handler `error_reporting()` no longer returns `0` for `@`-suppressed diagnostics (check `!(error_reporting() & $errno)` rather than `error_reporting() === 0`). Where an operation can fail normally, inspect its return value or use an API with an explicit failure contract.
 
 ## 5. External boundaries
 
