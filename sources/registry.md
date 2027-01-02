@@ -864,6 +864,18 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
 - **Limitations:** Mitigates some risks but does not eliminate kernel, daemon, image, or app vulnerabilities.
 
+### SRC-MYSQL-RELEASES
+
+- **Title:** MySQL Releases: Innovation and LTS
+- **Publisher:** Oracle Corporation / MySQL
+- **URL:** https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
+- **Class / type:** B — Primary issuing / implementation authority; official release and lifecycle policy
+- **Version / status:** MySQL 8.4 Reference Manual; living release policy
+- **Applicability:** Distinction between LTS and Innovation release tracks, support expectations, version numbering, and upgrade paths.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Subject to Oracle's documentation terms; link and summarize rather than reproduce substantial text.
+- **Limitations:** Release numbering and currently preferred LTS tracks can evolve. MySQL 8.4 is an LTS series but is not necessarily the newest LTS series; verify current product lifecycle before deployment decisions.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
