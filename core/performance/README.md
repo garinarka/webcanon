@@ -28,7 +28,7 @@ Google's current Core Web Vitals set includes:
 | Interaction to Next Paint (INP) | Responsiveness | ≤ 200 ms |
 | Cumulative Layout Shift (CLS) | Visual stability | ≤ 0.1 |
 
-The recommended "good" assessment is based on the 75th percentile of page loads, evaluated separately for mobile and desktop. Thresholds are not universal service-level objectives; choose project-specific targets where business, accessibility, or operational needs differ. Recheck the official metric definitions and thresholds before making current claims because Web Vitals can evolve.
+The recommended "good" assessment is based on the 75th percentile of page loads, evaluated separately for mobile and desktop. Passing Google's Core Web Vitals assessment requires **all three metrics** (LCP, INP, and CLS) to meet the "good" threshold at the 75th percentile; an aggregate score or partial pass does not satisfy the assessment. Note also that **INP** requires real user interactions and cannot be measured directly in non-interactive lab runs (lab tools typically use proxies such as Total Blocking Time, which do not guarantee field INP), and lab **CLS** captures only load-time shifts rather than full-page-lifespan shifts seen in the field. Thresholds are not universal service-level objectives; choose project-specific targets where business, accessibility, or operational needs differ. Recheck the official metric definitions and thresholds before making current claims because Web Vitals can evolve.
 
 ## 4. Optimization sequence
 
