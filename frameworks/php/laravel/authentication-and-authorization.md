@@ -26,7 +26,7 @@ Laravel provides Gates and Policies for authorization:
 - Gates are useful for closure-based abilities that are not naturally tied to a model.
 - Policies organize authorization decisions around a model or resource.
 
-Use policies for resource-oriented decisions and keep authorization logic centralized enough to audit. Avoid scattering role checks throughout controllers, templates, and query code without a consistent policy model.
+In Laravel 13.x, controller actions can also use the declarative `#[Authorize]` attribute (`Illuminate\Routing\Attributes\Controllers\Authorize`) as a shortcut for `can` middleware alongside Gates and Policies. Use policies for resource-oriented decisions and keep authorization logic centralized enough to audit, and remember that non-HTTP entry points (jobs, console commands, internal services) still require explicit policy checks. Avoid scattering role checks throughout controllers, templates, and query code without a consistent policy model.
 
 Authorization should consider the specific action, target object, tenant/account boundary, and relevant relationship—not merely a role label or the fact that a model was resolved.
 

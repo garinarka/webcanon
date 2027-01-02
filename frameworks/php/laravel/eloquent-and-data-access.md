@@ -14,7 +14,7 @@ Do not assume an ORM abstraction removes the need to understand generated querie
 
 ## 2. Mass assignment
 
-Eloquent protects models against mass assignment by requiring an explicit fillable/guarded policy. Treat this as a defense-in-depth boundary.
+Eloquent protects models against mass assignment by requiring an explicit fillable/guarded policy. In Laravel 13.x, models may configure this using PHP attributes (`#[Fillable([...])]`, `#[Guarded([...])]`, or `#[Unguarded]`) alongside traditional `$fillable`/`$guarded` properties used in earlier major versions. Treat this as a defense-in-depth boundary, and avoid careless use of `#[Unguarded]`, `Model::unguard()`, or `forceFill()` with untrusted input.
 
 - Do not pass an entire HTTP request payload to `create()`, `fill()`, or `update()`.
 - Select validated fields explicitly.
@@ -26,13 +26,13 @@ Eloquent protects models against mass assignment by requiring an explicit fillab
 
 Define relationships according to actual domain ownership and database constraints. Use eager loading when a known access pattern would otherwise trigger repeated queries, but do not eagerly load large graphs without measuring the cost.
 
-Watch for N+1 queries, accidental unbounded result sets, hidden lazy-loading behavior, and queries that omit tenant or ownership constraints. Paginate or stream large datasets according to the use case and resource limits.
+Watch for N+1 queries, accidental unbounded result sets, hidden lazy-loading behavior, and queries that omit tenant or ownership constraints. Enabling `Model::preventLazyLoading()` (commonly in non-production environments) helps surface unexpected lazy loading during development and testing. Paginate or stream large datasets according to the use case and resource limits.
 
 A relationship method or route model binding convention is not an authorization policy. Scope queries to the caller's permitted data and enforce authorization for sensitive actions.
 
 ## 4. Persistence and consistency
 
-Use database transactions when multiple writes must succeed or fail as one logical operation. Place transaction boundaries around the complete unit of work and consider external side effects separately; a database rollback cannot undo an already-sent email or HTTP request.
+Use database transactions when multiple writes must succeed or fail as one logical operation. `DB::transaction(..., $attempts)` supports automatic retries on deadlocks, so avoid placing non-idempotent external side effects inside retried transaction closures. Place transaction boundaries around the complete unit of work and consider external side effects separately; a database rollback cannot undo an already-sent email or HTTP request.
 
 Database constraints remain important even when validation and Eloquent model rules exist. Treat unique constraints, foreign keys, nullability, and check constraints as persistence-level invariants where supported by the chosen engine.
 

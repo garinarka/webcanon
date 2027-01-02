@@ -24,13 +24,13 @@ Validation is not authorization:
 
 ## 3. Use validated data deliberately
 
-Pass only validated fields into application operations. Avoid passing the entire request payload into model creation or update methods. Explicitly select allowed fields and use Eloquent's mass-assignment protections as an additional safeguard, not as a substitute for validation or authorization.
+Pass only validated fields—such as `$request->validated()` or `$request->safe()`—into application operations. Avoid passing the entire request payload (for example, `$request->all()`) into model creation or update methods. Explicitly select allowed fields and use Eloquent's mass-assignment protections as an additional safeguard, not as a substitute for validation or authorization.
 
 Be careful with nested arrays, wildcard rules, file uploads, nullable fields, and conditional validation. Test boundary cases rather than relying only on the happy path.
 
 ## 4. Form Request authorization
 
-Form Requests can encapsulate both validation rules and an authorization decision. Use the authorization method only when it can make a clear policy decision; otherwise delegate to a Gate, Policy, or application authorization service.
+Form Requests can encapsulate both validation rules and an authorization decision. A Form Request's `authorize()` method returns a `bool` or an authorization `Response` (failing with HTTP 403 via `AuthorizationException` when denied before the controller action runs). Use the authorization method only when it can make a clear policy decision; otherwise delegate to a Gate, Policy, or application authorization service.
 
 Do not assume that putting authorization in a Form Request means every code path in the application is protected. Background jobs, console commands, internal services, and alternate entry points may bypass HTTP Form Requests.
 
