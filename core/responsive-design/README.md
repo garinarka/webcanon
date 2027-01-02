@@ -16,14 +16,17 @@ Responsive design is not simply shrinking a desktop layout to fit a phone. It is
 - Prefer fluid sizing and resilient layout primitives where appropriate; use fixed dimensions only when the content or interaction requires them.
 - Prevent horizontal scrolling for ordinary page content at narrow widths, while allowing legitimate exceptions such as wide data tables with an accessible alternative.
 - Preserve reading order and interaction order when layout changes.
+- Do not disable user zooming or pinch-to-zoom (for example, do not set `user-scalable=no` or a restrictive `maximum-scale` in viewport metadata).
+- Support browser zoom, reflow at narrow widths and high zoom, and independent text resizing without loss of content or functionality.
+- Do not infer input capability solely from viewport width: small viewports may be operated with keyboards, and large displays may use touch, styluses, or mixed input modes. Ensure adequate target size and spacing for touch and imprecise pointers.
 - Avoid hover-only actions and ensure touch and keyboard alternatives exist.
-- Keep controls usable at increased zoom and text size.
+- Ensure sticky or fixed headers, banners, and overlays do not obscure focused elements, and ensure collapsed or off-canvas navigation and horizontal scroll containers (such as wide tables or diagrams) remain keyboard-accessible with clear accessible names and states.
 - Respect orientation and reduced-motion preferences; do not lock orientation without a compelling, accessible reason.
 - Test real content, long labels, localization expansion, empty states, and validation messages—not only ideal placeholder text.
 
 ## 3. Implementation considerations
 
-Use viewport configuration appropriate to the target platform. Build layouts with flexible grids, intrinsic sizing, relative units, and media/container queries where supported. Images and embedded media should adapt without distortion or unexpected overflow. Do not hide essential content solely to make a narrow layout appear cleaner.
+Use viewport configuration appropriate to the target platform without restricting user scaling. Build layouts with flexible grids, intrinsic sizing, relative units, and media/container queries where supported. Apply viewport-based typography carefully—bare viewport-width font sizing without clamping or a relative base can defeat browser zoom. Images and embedded media should adapt without distortion or unexpected overflow. Do not hide essential content solely to make a narrow layout appear cleaner.
 
 Mobile-first development can be a useful workflow when constraints justify it, but it is not a universal requirement. Choose the implementation sequence that best exposes content and interaction constraints early.
 
@@ -33,6 +36,7 @@ Evaluate representative viewport widths, portrait and landscape where relevant, 
 
 ## 5. References
 
-- [SRC-W3C-CSS-SNAPSHOT-2025](../../sources/registry.md#src-w3c-css-snapshot-2025)
+- [SRC-W3C-CSS-SNAPSHOT-2026](../../sources/registry.md#src-w3c-css-snapshot-2026)
 - [SRC-W3C-WCAG22](../../sources/registry.md#src-w3c-wcag22)
 - [SRC-WHATWG-HTML](../../sources/registry.md#src-whatwg-html)
+- [Core accessibility guidance](../accessibility/README.md)

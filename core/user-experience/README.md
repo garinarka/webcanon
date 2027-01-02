@@ -36,6 +36,7 @@ Organize content and functionality around user mental models and tasks:
 
 ## 4. Interaction and feedback
 
+- Map end-to-end user flows, including entry and exit points, branching edge cases, multi-step progress, and how user state is preserved across steps or interruptions.
 - Make available actions and system status perceivable.
 - Provide timely feedback for submitted, pending, successful, failed, and unavailable operations.
 - Prevent avoidable errors and support recovery without losing user input.
@@ -46,13 +47,13 @@ Organize content and functionality around user mental models and tasks:
 
 ## 5. Visual design and design systems
 
-Visual design should support hierarchy, readability, recognition, and task completion. Establish reusable tokens and components where consistency and maintenance justify them. Document component purpose, states, variants, accessibility behavior, and responsive behavior.
+Visual design should support hierarchy, readability, recognition, and task completion. Favor a legible type scale, comfortable line length and spacing, sufficient contrast, and respect for user text scaling. Establish reusable tokens and components where consistency and maintenance justify them; match formal design-system investment to product scale and maintenance needs rather than adding premature overhead to small prototypes. Document component purpose, states, variants, accessibility behavior, and responsive behavior.
 
 Typography, spacing, color, iconography, and motion should be selected for legibility and meaning, not trend alone. Do not encode information only through color or decorative shape. A design system is a maintained product interface contract, not merely a component gallery or a collection of aesthetic tokens.
 
 ## 6. UX writing and internationalization
 
-Use concise, specific language that helps users understand what happened and what they can do next. Prefer action labels that describe outcomes, error messages that explain recovery, and content that avoids unexplained jargon. Plan for translation, locale-specific formats, text expansion, bidirectional scripts, and culturally appropriate content where the audience requires it; do not assume every user shares one language or locale.
+Use concise, specific language and consistent interface terminology that helps users understand what happened and what they can do next. Prefer action labels that describe outcomes, error messages that explain recovery, and content that avoids unexplained jargon. Plan for translation, locale-specific formats, text expansion, bidirectional scripts, and culturally appropriate content where the audience requires it; avoid concatenated UI strings and culturally narrow assumptions about name, address, date, or number structures, and do not assume every user shares one language or locale.
 
 ## 7. Usability evaluation
 
@@ -62,7 +63,10 @@ A usability test does not prove accessibility conformance, and a heuristic revie
 
 ## 8. References
 
-- [SRC-W3C-DESIGN-PRINCIPLES](../../sources/registry.md#src-w3c-design-principles)
-- [SRC-GOOGLE-SEO-STARTER](../../sources/registry.md#src-google-seo-starter) (content quality and discoverability only)
+- [SRC-W3C-DESIGN-PRINCIPLES](../../sources/registry.md#src-w3c-design-principles) (user-first web platform principles only; W3C TAG Group Note for specification design, not a product UX research or design-system standard)
+- [SRC-ISO-IEC-25010-2023](../../sources/registry.md#src-iso-iec-25010-2023) (Interaction capability product quality attribute)
+- [Source authority matrix](../../governance/source-authority-matrix.md) (empirical UX research evidence classes)
+- [Quality model and standard selection](../../quality-assurance/quality-model-and-standard-selection.md)
+- [Core search visibility](../search-visibility/README.md)
 - [Core accessibility guidance](../accessibility/README.md)
 - [Core responsive design](../responsive-design/README.md)
