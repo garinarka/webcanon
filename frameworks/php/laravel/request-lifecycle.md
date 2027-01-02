@@ -12,7 +12,7 @@ For a conventional HTTP deployment, requests are directed by the web server to t
 
 Do not move the public entry point to the repository root or expose the project root as the document root. The public directory is the intended web-accessible boundary; source files, environment files, dependency metadata, and internal storage must not be exposed as public content.
 
-The exact application skeleton and bootstrap configuration can evolve between Laravel major versions. Follow the versioned documentation and actual project structure rather than copying a bootstrap example from another major release.
+The exact application skeleton and bootstrap configuration can evolve between Laravel major versions. In Laravel 13.x, routing, middleware, and exception handling are configured through `bootstrap/app.php` (`Application::configure()`, `->withRouting()`, `->withMiddleware()`, and `->withExceptions()`), rather than Laravel 10's legacy `app/Http/Kernel.php` and `app/Console/Kernel.php` files. Follow the versioned documentation and actual project structure rather than copying a bootstrap example from another major release.
 
 ## 2. Request lifecycle
 
@@ -34,11 +34,11 @@ Laravel's service container manages dependency resolution and dependency injecti
 
 Bind an interface to an implementation when the application needs an explicit abstraction boundary, alternative implementation, or lifecycle policy. Avoid creating bindings for every class without a design reason; Laravel can automatically resolve many concrete classes.
 
-Understand binding lifetimes and contextual bindings before introducing shared mutable state. A singleton or scoped binding has lifecycle implications, particularly under long-running workers and application servers. Do not assume request-scoped state is safe to retain globally.
+Understand binding lifetimes and contextual bindings before introducing shared mutable state. `singleton()` persists an instance for the container/worker lifetime (Laravel 13 also supports the `#[Singleton]` attribute), whereas `scoped()` flushes the instance at the start of each new request or job lifecycle (for example, under Laravel Octane or queue workers). Do not assume request-scoped state is safe to retain globally.
 
 ## 4. Service providers
 
-Service providers are Laravel's central application bootstrapping mechanism. Their registration phase should establish container bindings; their boot phase should configure services that depend on registrations being available.
+Service providers are Laravel's central application bootstrapping mechanism. Their `register()` phase should only establish container bindings—do not register routes, event listeners, or other functionality there, and do not depend on services registered by other providers that may not have loaded yet. Their `boot()` phase runs after all providers have been registered, making it the appropriate place to configure services that depend on registered bindings. Deferred providers (implementing `DeferrableProvider`) are strictly for providers that only register container bindings.
 
 Keep provider responsibilities cohesive. Avoid performing request-specific work, slow network calls, or irreversible side effects during application bootstrap. A provider may be loaded in console, HTTP, testing, or worker contexts, not only a browser request.
 
