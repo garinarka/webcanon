@@ -605,11 +605,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL Versioning Policy
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/support/versioning/
-- **Class / type:** B — Primary issuing / implementation authority; Official release and support policy
-- **Version / status:** Living policy
+- **Class / type:** B — Primary issuing / implementation authority; official release and support policy
+- **Version / status:** Living policy; status: current at access
 - **Applicability:** Major releases, supported branches, patch releases, end-of-life dates.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Recheck before selecting or claiming production support.
 
 ### SRC-POSTGRESQL-19-DOCS
@@ -617,11 +617,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Documentation
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned database documentation
-- **Version / status:** PostgreSQL 19.0; released 2026-11-19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned database documentation
+- **Version / status:** PostgreSQL 19.0; released 2026-11-19; status: current
 - **Applicability:** PostgreSQL 19 SQL, schema, queries, administration, security, performance, operations.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Verify patch version, extensions, and configuration.
 
 ### SRC-POSTGRESQL-19-TRANSACTIONS
@@ -629,11 +629,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Transactions Tutorial
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/tutorial-transactions.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned database documentation
-- **Version / status:** PostgreSQL 19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned database documentation
+- **Version / status:** PostgreSQL 19; status: current
 - **Applicability:** Transaction blocks, commit, rollback, atomic multi-statement operations.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Introductory model; consult command-specific documentation for exceptions.
 
 ### SRC-POSTGRESQL-19-ISOLATION
@@ -641,11 +641,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Transaction Isolation
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/transaction-iso.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned concurrency documentation
-- **Version / status:** PostgreSQL 19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned concurrency documentation
+- **Version / status:** PostgreSQL 19; status: current
 - **Applicability:** Isolation levels, MVCC snapshots, anomalies, serialization failures.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** PostgreSQL-specific; do not generalize to other engines.
 
 ### SRC-POSTGRESQL-19-CONSTRAINTS
@@ -653,11 +653,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Constraints
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/ddl-constraints.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned SQL documentation
-- **Version / status:** PostgreSQL 19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned SQL documentation
+- **Version / status:** PostgreSQL 19; status: current
 - **Applicability:** CHECK, NOT NULL, UNIQUE, primary-key, foreign-key, exclusion constraints.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Constraint semantics differ across engines.
 
 ### SRC-POSTGRESQL-19-INDEXES
@@ -665,11 +665,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Indexes
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/indexes.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned performance documentation
-- **Version / status:** PostgreSQL 19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned performance documentation
+- **Version / status:** PostgreSQL 19; status: current
 - **Applicability:** Index types, multicolumn, expression and partial indexes, index usage.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Index utility depends on workload, statistics, data distribution, and plans.
 
 ### SRC-POSTGRESQL-19-BACKUP
@@ -677,11 +677,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Backup and Restore
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/backup.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned operations documentation
-- **Version / status:** PostgreSQL 19
+- **Class / type:** B — Primary issuing / implementation authority; official versioned operations documentation
+- **Version / status:** PostgreSQL 19; status: current
 - **Applicability:** SQL dumps, filesystem backups, continuous archiving, WAL, PITR.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Validate against topology, RPO/RTO, storage, and restore procedure.
 
 ### SRC-POSTGRESQL-19-AUTH
@@ -689,11 +689,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PostgreSQL 19 Client Authentication
 - **Publisher:** PostgreSQL Global Development Group
 - **URL:** https://www.postgresql.org/docs/19/client-authentication.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned security documentation
-- **Version / status:** PostgreSQL 19
-- **Applicability:** Client authentication, pg_hba.conf, methods, trust boundaries.
+- **Class / type:** B — Primary issuing / implementation authority; official versioned security documentation
+- **Version / status:** PostgreSQL 19; status: current
+- **Applicability:** Client authentication, `pg_hba.conf`, methods, trust boundaries.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PostgreSQL License (permissive notice at postgresql.org/docs/19/legalnotice.html); prefer linking and original summaries, and preserve required copyright/license notices if reproducing.
 - **Limitations:** Review against network topology, TLS, roles, and operations.
 
 ### SRC-MYSQL-84-DOCS
@@ -701,11 +701,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** MySQL 8.4 Reference Manual
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned database documentation
-- **Version / status:** MySQL 8.4 LTS track
+- **Class / type:** B — Primary issuing / implementation authority; official versioned database documentation
+- **Version / status:** MySQL 8.4 LTS track; status: current
 - **Applicability:** MySQL 8.4 server, SQL, storage engines, security, performance, operations.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** Edition, configuration, engine, and patch level can affect behavior.
 
 ### SRC-MYSQL-84-INNODB
@@ -713,11 +713,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** MySQL 8.4 InnoDB Storage Engine
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/innodb-introduction.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned storage-engine documentation
-- **Version / status:** MySQL 8.4
+- **Class / type:** B — Primary issuing / implementation authority; official versioned storage-engine documentation
+- **Version / status:** MySQL 8.4; status: current
 - **Applicability:** InnoDB transactions, crash recovery, row locks, clustered indexes, MVCC.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** InnoDB-specific; other storage engines may differ.
 
 ### SRC-MYSQL-84-ISOLATION
@@ -725,11 +725,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** MySQL 8.4 InnoDB Transaction Isolation
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned concurrency documentation
-- **Version / status:** MySQL 8.4
+- **Class / type:** B — Primary issuing / implementation authority; official versioned concurrency documentation
+- **Version / status:** MySQL 8.4; status: current
 - **Applicability:** InnoDB isolation levels and concurrency behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** Isolation names do not imply identical semantics across engines.
 
 ### SRC-MYSQL-84-PRIVILEGES
@@ -737,11 +737,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** MySQL 8.4 Privileges
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/privileges-provided.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned security documentation
-- **Version / status:** MySQL 8.4
+- **Class / type:** B — Primary issuing / implementation authority; official versioned security documentation
+- **Version / status:** MySQL 8.4; status: current
 - **Applicability:** Global, database, table, column, routine privileges; static and dynamic privileges.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** Inspect effective grants, roles, authentication, and server configuration.
 
 ### SRC-MYSQL-84-MYSQLDUMP
@@ -749,23 +749,23 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** MySQL 8.4 mysqldump
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/mysqldump.html
-- **Class / type:** B — Primary issuing / implementation authority; Official versioned backup-tool documentation
-- **Version / status:** MySQL 8.4
+- **Class / type:** B — Primary issuing / implementation authority; official versioned backup-tool documentation
+- **Version / status:** MySQL 8.4; status: current
 - **Applicability:** Logical backups, consistency options, required privileges, restore caveats.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
-- **Limitations:** --single-transaction consistency applies to transactional tables; concurrent DDL can invalidate dump.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
+- **Limitations:** `--single-transaction` consistency applies to transactional tables; concurrent DDL can invalidate dump.
 
 ### SRC-PHP-FPM-MANUAL
 
 - **Title:** PHP FastCGI Process Manager
 - **Publisher:** The PHP Documentation Group / PHP Project
 - **URL:** https://www.php.net/manual/en/install.fpm.php
-- **Class / type:** B — Primary issuing / implementation authority; Official PHP SAPI documentation
-- **Version / status:** PHP Manual; living
+- **Class / type:** B — Primary issuing / implementation authority; official PHP SAPI documentation
+- **Version / status:** PHP Manual; living; status: current at access
 - **Applicability:** FPM architecture, installation, process management, pools, FastCGI deployment.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PHP Manual content (including user-contributed notes per About user notes) is licensed under Creative Commons Attribution 3.0 or later per the official manual copyright notice; verify individual notices and third-party material before reproducing.
 - **Limitations:** Build/platform/configuration dependent; never expose FPM to untrusted networks.
 
 ### SRC-PHP-FPM-CONFIGURATION
@@ -773,11 +773,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** PHP-FPM Configuration
 - **Publisher:** The PHP Documentation Group / PHP Project
 - **URL:** https://www.php.net/manual/en/install.fpm.configuration.php
-- **Class / type:** B — Primary issuing / implementation authority; Official PHP configuration reference
-- **Version / status:** PHP Manual; living
+- **Class / type:** B — Primary issuing / implementation authority; official PHP configuration reference
+- **Version / status:** PHP Manual; living; status: current at access
 - **Applicability:** FPM global and pool directives, listeners, process manager, status and slow logs.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** PHP Manual content (including user-contributed notes per About user notes) is licensed under Creative Commons Attribution 3.0 or later per the official manual copyright notice; verify individual notices and third-party material before reproducing.
 - **Limitations:** Defaults and directives vary by PHP version and platform.
 
 ### SRC-NGINX-PROXY
@@ -785,11 +785,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Nginx ngx_http_proxy_module
 - **Publisher:** F5, Inc. / Nginx
 - **URL:** https://nginx.org/en/docs/http/ngx_http_proxy_module.html
-- **Class / type:** B — Primary issuing / implementation authority; Official server module reference
-- **Version / status:** Living Nginx documentation
-- **Applicability:** Reverse proxying, upstream request/response, forwarded headers, timeouts, proxy_pass.
+- **Class / type:** B — Primary issuing / implementation authority; official server module reference
+- **Version / status:** Living Nginx documentation; status: current at access
+- **Applicability:** Reverse proxying, upstream request/response, forwarded headers, timeouts, `proxy_pass`.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Nginx software is licensed under a 2-clause BSD license (nginx.org/LICENSE); nginx.org documentation pages do not state a separate page license—follow site notices and prefer linking and original summaries.
 - **Limitations:** Defaults and directive availability depend on Nginx version and build.
 
 ### SRC-NGINX-HTTPS
@@ -797,11 +797,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Nginx Configuring HTTPS Servers
 - **Publisher:** F5, Inc. / Nginx
 - **URL:** https://nginx.org/en/docs/http/configuring_https_servers.html
-- **Class / type:** B — Primary issuing / implementation authority; Official TLS server configuration guidance
-- **Version / status:** Living Nginx documentation
+- **Class / type:** B — Primary issuing / implementation authority; official TLS server configuration guidance
+- **Version / status:** Living Nginx documentation; status: current at access
 - **Applicability:** HTTPS listeners, certificates, private keys, protocol configuration, SNI.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Nginx software is licensed under a 2-clause BSD license (nginx.org/LICENSE); nginx.org documentation pages do not state a separate page license—follow site notices and prefer linking and original summaries.
 - **Limitations:** Review TLS policy against current cryptographic guidance and deployed OpenSSL.
 
 ### SRC-DOCKER-BUILD-BEST-PRACTICES
@@ -809,11 +809,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Docker Build Best Practices
 - **Publisher:** Docker, Inc.
 - **URL:** https://docs.docker.com/build/building/best-practices/
-- **Class / type:** B — Primary issuing / implementation authority; Official container build documentation
-- **Version / status:** Living Docker documentation
+- **Class / type:** B — Primary issuing / implementation authority; official container build documentation
+- **Version / status:** Living Docker documentation; status: current at access
 - **Applicability:** Multi-stage builds, image layers, cache, image size, Dockerfile maintenance.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Docker documentation source repository (github.com/docker/docs) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Not a complete supply-chain or runtime security assessment.
 
 ### SRC-DOCKER-VOLUMES
@@ -821,11 +821,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Docker Volumes
 - **Publisher:** Docker, Inc.
 - **URL:** https://docs.docker.com/engine/storage/volumes/
-- **Class / type:** B — Primary issuing / implementation authority; Official storage documentation
-- **Version / status:** Living Docker documentation
+- **Class / type:** B — Primary issuing / implementation authority; official storage documentation
+- **Version / status:** Living Docker documentation; status: current at access
 - **Applicability:** Persistent container data, volume lifecycle, bind mounts, storage management.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Docker documentation source repository (github.com/docker/docs) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Volumes are not backups; retention and restore are separate.
 
 ### SRC-DOCKER-NETWORKING
@@ -833,11 +833,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Docker Networking Overview
 - **Publisher:** Docker, Inc.
 - **URL:** https://docs.docker.com/engine/network/
-- **Class / type:** B — Primary issuing / implementation authority; Official networking documentation
-- **Version / status:** Living Docker documentation
+- **Class / type:** B — Primary issuing / implementation authority; official networking documentation
+- **Version / status:** Living Docker documentation; status: current at access
 - **Applicability:** Container interfaces, bridges, routing, DNS, service connectivity.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Docker documentation source repository (github.com/docker/docs) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Network reachability is not application authorization.
 
 ### SRC-DOCKER-SECURITY
@@ -845,11 +845,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Docker Engine Security
 - **Publisher:** Docker, Inc.
 - **URL:** https://docs.docker.com/engine/security/
-- **Class / type:** B — Primary issuing / implementation authority; Official container security documentation
-- **Version / status:** Living Docker documentation
+- **Class / type:** B — Primary issuing / implementation authority; official container security documentation
+- **Version / status:** Living Docker documentation; status: current at access
 - **Applicability:** Daemon attack surface, namespaces, cgroups, container configuration, kernel security.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Docker documentation source repository (github.com/docker/docs) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Not a complete threat model; containers share the host kernel.
 
 ### SRC-DOCKER-ROOTLESS
@@ -857,11 +857,11 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Title:** Docker Rootless Mode
 - **Publisher:** Docker, Inc.
 - **URL:** https://docs.docker.com/engine/security/rootless/
-- **Class / type:** B — Primary issuing / implementation authority; Official Docker security documentation
-- **Version / status:** Living Docker documentation
+- **Class / type:** B — Primary issuing / implementation authority; official Docker security documentation
+- **Version / status:** Living Docker documentation; status: current at access
 - **Applicability:** Unprivileged daemon and containers, prerequisites, UID/GID mapping.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the publisher's applicable documentation license and notices; prefer linking and original summaries. PHP Manual content is covered by its Creative Commons Attribution 3.0 or later notice.
+- **Reuse:** Docker documentation source repository (github.com/docker/docs) is licensed under Apache License 2.0 (trademarks and brand assets separate); prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Mitigates some risks but does not eliminate kernel, daemon, image, or app vulnerabilities.
 
 ### SRC-MYSQL-RELEASES
@@ -870,10 +870,10 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Publisher:** Oracle Corporation / MySQL
 - **URL:** https://dev.mysql.com/doc/refman/8.4/en/mysql-releases.html
 - **Class / type:** B — Primary issuing / implementation authority; official release and lifecycle policy
-- **Version / status:** MySQL 8.4 Reference Manual; living release policy
+- **Version / status:** MySQL 8.4 Reference Manual; living release policy; status: current at access
 - **Applicability:** Distinction between LTS and Innovation release tracks, support expectations, version numbering, and upgrade paths.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Subject to Oracle's documentation terms; link and summarize rather than reproduce substantial text.
+- **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** Release numbering and currently preferred LTS tracks can evolve. MySQL 8.4 is an LTS series but is not necessarily the newest LTS series; verify current product lifecycle before deployment decisions.
 
 ## 3. Maintenance rules
