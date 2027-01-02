@@ -324,6 +324,54 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** Published 2025 release web page footer states Creative Commons Attribution 3.0 Unported (CC BY 3.0); verify exact repository and artifact license notices before reproducing (OWASP project policy may specify different terms for some artifacts).
 - **Limitations:** Awareness document, not a complete security standard, risk assessment, or proof of application security.
 
+### SRC-PHP-MANUAL
+
+- **Title:** PHP Manual
+- **Publisher:** The PHP Documentation Group / PHP Project
+- **URL:** https://www.php.net/manual/en/
+- **Class / type:** B — Primary issuing / implementation authority; official language and runtime documentation
+- **Version / status:** Living manual; the manual identifies coverage for PHP 7 and PHP 8; status: current at access (manual front matter dated 1 January 2027)
+- **Applicability:** PHP language reference, core runtime, built-in functions, extensions, configuration, security guidance, and migration documentation. Use the relevant section and changelog for the claim and target version.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Manual text and comments are distributed under Creative Commons Attribution 3.0 or later per the official copyright notice; verify individual notices and third-party material before reproducing.
+- **Limitations:** Official project documentation, not a claim that PHP has a separately ratified formal language specification. Some pages describe extension or SAPI behavior rather than language semantics; identify the relevant layer.
+
+### SRC-PHP-SUPPORTED-VERSIONS
+
+- **Title:** PHP Supported Versions
+- **Publisher:** The PHP Project
+- **URL:** https://www.php.net/supported-versions.php
+- **Class / type:** B — Primary issuing / implementation authority; official runtime lifecycle policy
+- **Version / status:** Living support schedule; status: current at access
+- **Applicability:** Active support, security-only support, and end-of-life dates for PHP release branches.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Metadata and factual lifecycle information; check site notices before reproducing substantial page content.
+- **Limitations:** Lifecycle information changes over time. Recheck before making current support claims; a supported branch is not automatically the best target for a new project.
+
+### SRC-PHP-RELEASES
+
+- **Title:** PHP Releases
+- **Publisher:** The PHP Project
+- **URL:** https://www.php.net/releases/
+- **Class / type:** B — Primary issuing / implementation authority; official release archive and announcements
+- **Version / status:** Living release index; status: current at access
+- **Applicability:** Official PHP release versions, dates, changelogs, release announcements, and supported-branch releases.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Metadata and factual release information; check exact notices before reproducing release assets or substantial text.
+- **Limitations:** Historical release listings do not imply that a branch remains supported. Use `SRC-PHP-SUPPORTED-VERSIONS` for lifecycle status.
+
+### SRC-PHP-86-MIGRATION
+
+- **Title:** Migrating from PHP 8.5.x to PHP 8.6.x
+- **Publisher:** The PHP Documentation Group / PHP Project
+- **URL:** https://www.php.net/manual/en/migration86.php
+- **Class / type:** B — Primary issuing / implementation authority; official version migration guide
+- **Version / status:** PHP 8.6 migration guide; status: current for the 8.5-to-8.6 migration at access
+- **Applicability:** New features, backward-incompatible changes, deprecated features, and other migration considerations when upgrading from PHP 8.5 to PHP 8.6.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** PHP Manual content is covered by the manual's Creative Commons Attribution 3.0 or later notice; verify individual notices and third-party material before reproducing.
+- **Limitations:** Covers the 8.5-to-8.6 transition only. Projects upgrading across multiple minor branches must also review each intervening migration guide and relevant release notes.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
