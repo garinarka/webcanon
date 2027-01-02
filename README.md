@@ -47,7 +47,9 @@ The repository will be organized around the following areas as they are implemen
 - `architecture-patterns/` and `specialized-domains/` — reusable architectural and domain guidance.
 - `governance/`, `quality-assurance/`, and `secure-engineering/` — engineering controls.
 - `profiles/` — composable technology and project profiles.
-- `skills/` — installable AI agent skills.
+- `AGENTS.md`, `GEMINI.md`, and `.github/copilot-instructions.md` — initial repository instruction adapters for supported agents.
+- `docs/agent-integration/` — adapter contract, compatibility notes, and context trust boundaries.
+- `skills/` — future installable AI agent skills; packaging is a separate phase.
 - `packages/` and `tools/` — future distribution and validation tooling.
 - `docs/` and `sources/` — architecture records, workflows, and source references.
 
