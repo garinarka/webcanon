@@ -9,7 +9,7 @@
 
 PHP source files commonly begin with the `<?php` opening tag. In files containing only PHP, omit the closing `?>` tag to avoid accidental trailing whitespace or output. When PHP is embedded in a template, transitions between PHP and non-PHP text affect output and must be intentional.
 
-Use the short echo tag `<?= ... ?>` only where the target runtime and template conventions make the behavior clear. Do not confuse PHP's source syntax with HTML escaping: emitting a string is not automatically safe HTML output. Output encoding belongs to the output context and application security design.
+Use the short echo tag `<?= ... ?>` (always available independently of `short_open_tag` since PHP 5.4) only where template conventions make the behavior clear; avoid the short open tag `<?` because it depends on `short_open_tag` and reduces portability. Do not confuse PHP's source syntax with HTML escaping: emitting a string is not automatically safe HTML output. Output encoding belongs to the output context and application security design.
 
 ## 2. Expressions, values, and control flow
 
@@ -17,7 +17,7 @@ PHP is dynamically typed. Variables do not have a fixed declared type, and opera
 
 Use explicit comparisons and validate input before using it in domain decisions. In particular, distinguish strict identity comparison (`===` / `!==`) from loose comparison (`==` / `!=`), and understand the truthiness rules before using values in conditional expressions.
 
-Prefer control flow that makes exceptional and boundary cases visible. `match` and `switch` have different semantics; do not substitute one for the other without checking comparison and fall-through behavior. Loops and iteration constructs should make termination and mutation behavior clear.
+Prefer control flow that makes exceptional and boundary cases visible. `match` is an expression using strict (`===`) comparison with no fall-through that throws `UnhandledMatchError` if no arm matches, whereas `switch` is a statement using loose (`==`) comparison with fall-through; do not substitute one for the other without checking those semantics. Loops and iteration constructs should make termination and mutation behavior clear.
 
 ## 3. Arrays and iteration
 

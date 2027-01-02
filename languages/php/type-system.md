@@ -15,15 +15,16 @@ Avoid using implicit coercion as input validation. Validate external data at bou
 
 ## 2. Type declarations
 
-PHP supports declarations for function parameters and return values, class properties, and (since PHP 8.3) class constants. Supported declaration forms include built-in and class/interface types, nullable types, union types, intersection types, and disjunctive normal form (DNF) types, subject to version availability.
+PHP supports declarations for function parameters and return values, class properties, and (since PHP 8.3) class, interface, trait, and enum constants. Supported declaration forms include built-in and class/interface types, nullable types, union types, intersection types, and disjunctive normal form (DNF) types, subject to version availability.
 
-Important special types include:
+Important special types and placement restrictions include:
 
 - `mixed`: accepts any value and should be used only when that flexibility is intentional.
-- `void`: indicates that a function does not return a value.
-- `never`: indicates a function does not return normally, for example because it always throws or exits.
+- `void`: indicates that a function does not return a value (return type only).
+- `never`: indicates a function does not return normally, for example because it always throws or exits (return type only).
 - `static`: a late-static-bound return type in supported contexts.
 - `iterable`: accepts arrays and Traversable objects.
+- `callable`: cannot be used as a class property or class constant type declaration; use `Closure` where appropriate.
 - `null`, `false`, and `true`: standalone types are version-sensitive and should be checked against the target runtime.
 
 Type declarations are runtime-enforced contracts, not proof that untrusted data has been validated semantically. A string type does not establish that a value is a valid email address, safe HTML, or authorized identifier.
@@ -44,17 +45,19 @@ function calculateTotal(int $quantity, float $unitPrice): float
 
 The placement and semantics of `strict_types` matter:
 
-- The declaration must be in the appropriate position at the beginning of the file.
-- Strict typing affects calls made from a file that enables it; it is not a global project-wide switch.
-- It applies to scalar type declarations, with the documented `int`-to-`float` exception.
-- Calls originating in a file without strict typing use that caller's coercive behavior, even if the callee was declared in a strict file.
-- Calls from internal functions are not affected in the same way as ordinary userland calls.
+- `declare(strict_types=1);` must be the very first statement in the script (before `namespace` or any other statement) and cannot use block syntax (`declare(strict_types=1) { ... }`).
+- Strict typing is not a global project-wide switch; it applies per file across distinct boundaries:
+  - **Function and method call arguments** follow the **calling file's** `strict_types` setting (including calls to internal functions made from a strict file).
+  - **Return values** follow the **defining file's** `strict_types` setting (where `return` executes), regardless of whether the caller enabled strict typing.
+  - **Typed property assignments** follow the **file performing the assignment**.
+- It applies only to scalar type declarations, with the documented `int`-to-`float` exception.
+- Callbacks invoked from internal functions (such as `array_map()`) are not affected by the caller's `strict_types` declaration.
 
 Do not describe `strict_types=1` as making PHP statically typed. It changes scalar argument coercion rules; it does not remove dynamic values, runtime checks, or the need for input validation.
 
 ## 4. Typed properties and initialization
 
-Typed properties must be initialized before they are read unless they have a valid default or are nullable and explicitly initialized to `null`. An uninitialized typed property is distinct from a property whose value is `null`.
+Typed properties must be initialized before they are read unless they have a valid default or are nullable and explicitly initialized to `null`. An uninitialized typed property is distinct from a property whose value is `null`; reading an uninitialized typed property throws an `Error` rather than evaluating to `null`. In PHP 8.6, `readonly` properties may declare default values, and the default counts as initialization so the property cannot be reassigned even in the constructor.
 
 Initialize object state through constructors or deliberate initialization methods. Avoid relying on partially initialized objects or suppressing errors caused by reading uninitialized properties.
 
@@ -81,9 +84,8 @@ The following are selected milestones, not a complete compatibility table:
 | Intersection types | PHP 8.1 |
 | `never` return type | PHP 8.1 |
 | DNF types | PHP 8.2 |
-| Standalone `null` and `false` types | PHP 8.2 |
+| Standalone `null`, `false`, and `true` types | PHP 8.2 |
 | Typed class constants | PHP 8.3 |
-| `true` standalone type | PHP 8.2 |
 
 This table is intentionally selective. Confirm exact feature constraints and later changes in the version-matched manual before using a feature in a compatibility-sensitive module.
 
@@ -101,4 +103,5 @@ For type-sensitive code:
 
 - [SRC-PHP-MANUAL](../../sources/registry.md#src-php-manual)
 - [Runtime and versioning](./runtime-and-versioning.md)
+- [Version compatibility](./version-compatibility.md)
 - [Verification](./verification.md)
