@@ -14,10 +14,10 @@ The objective is to keep business decisions from depending directly on delivery 
 ## 2. Core concepts
 
 - **Application/domain core:** business rules and use-case behavior.
-- **Inbound port:** an interface through which an actor requests application behavior.
-- **Inbound adapter:** translates an external interaction (for example HTTP, CLI, or a message) into a port invocation.
-- **Outbound port:** an interface describing a capability the application needs from the outside world.
-- **Outbound adapter:** implements that capability using a concrete database, filesystem, API, or messaging technology.
+- **Inbound port (primary / driving port):** an interface through which an actor requests application behavior.
+- **Inbound adapter (primary / driving adapter):** translates an external interaction (for example HTTP, CLI, or a message) into a port invocation.
+- **Outbound port (secondary / driven port):** an interface describing a capability the application needs from the outside world.
+- **Outbound adapter (secondary / driven adapter):** implements that capability using a concrete database, filesystem, API, or messaging technology.
 
 The application core owns the abstractions it needs. Infrastructure adapters depend on those abstractions; the core should not import concrete infrastructure implementations.
 

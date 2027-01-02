@@ -51,6 +51,8 @@ Where duplicate effects are unacceptable, design an idempotency strategy with:
 - defined expiry/retention and replay response behavior;
 - protection against concurrent use of the same key.
 
+Reusing an existing idempotency key with a different request payload must be rejected as a conflict/error rather than silently replaying the prior outcome or executing again. A concurrent request arriving while the first request for the same key is still in flight must be serialized or rejected (for example, returning a conflict or retry-later response using an atomic in-progress state or lock) rather than executing duplicate side effects in parallel.
+
 A unique key alone is not a complete idempotency design. The persistence and response behavior must be atomic enough for the required guarantee.
 
 ## 5. External side effects and distributed workflows

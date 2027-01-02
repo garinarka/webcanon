@@ -38,7 +38,7 @@ A module may use internal layers, but its public contract should not expose pers
 
 ## 4. Data and transaction boundaries
 
-A single relational database can be used by a modular monolith, but a shared database does not automatically create modularity. Table ownership, write authority, schema-change coordination, and cross-module queries still need explicit rules.
+A single relational database can be used by a modular monolith, but a shared database does not automatically create modularity. Table ownership, write authority, schema-change coordination, and cross-module queries still need explicit rules. Cross-module foreign keys and direct SQL joins across module-owned tables create schema-level coupling; treat them as intentional, reviewed decisions and prefer identifier references, public module contracts, or explicit read models where strict decoupling is required.
 
 Local transactions can simplify invariants spanning operations within one database transaction. Do not assume a database transaction can atomically include external APIs, email, payment gateways, or message brokers. Use outbox/inbox, idempotency, or compensation patterns when the workflow requires reliable coordination with external effects.
 
