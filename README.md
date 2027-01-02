@@ -32,7 +32,7 @@ Project profiles compose relevant modules without duplicating inherited guidance
 - Quality assurance control plane with traceability and evidence tracking.
 - Technology and version detection.
 - Composable project profiles.
-- Agent Skills packages using the open Agent Skills format.
+- Further Agent Skills packages using the open Agent Skills format.
 - Initial distribution through the Vercel Skills CLI.
 - A later custom npm CLI for detection, installation, updates, integrity checks, and audits.
 - Automated documentation, metadata, link, and package validation.
