@@ -42,3 +42,11 @@ Each language module should identify:
 ## 5. Current limitations
 
 The language ecosystem is incomplete. PHP is the first initial module; JavaScript / TypeScript and Python have not yet been added. No language detector, version resolver, compatibility analyzer, or automated source-freshness monitor exists yet.
+
+## 6. Related documents
+
+- [Global Core Knowledge](../core/README.md)
+- [Knowledge inheritance and composition](../docs/architecture/knowledge-inheritance.md)
+- [Governance overview](../governance/README.md)
+- [QA Control Plane](../quality-assurance/README.md)
+- [Curated source registry](../sources/registry.md)

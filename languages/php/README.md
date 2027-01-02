@@ -18,6 +18,7 @@ The PHP Manual is authoritative project documentation, but this module does not 
 | Module | Responsibility |
 |---|---|
 | [Runtime and versioning](./runtime-and-versioning.md) | Supported branches, runtime/SAPI distinctions, version detection, compatibility |
+| [Version compatibility](./version-compatibility.md) | Selected PHP 8.3–8.6 feature milestones, syntax/API boundaries, and upgrade review |
 | [Language semantics](./language-semantics.md) | Syntax, expressions, control flow, values, namespaces, inclusion |
 | [Type system](./type-system.md) | Dynamic typing, coercion, declarations, strict typing, composite types |
 | [Functions and object model](./functions-and-object-model.md) | Functions, closures, classes, interfaces, traits, enums, attributes, generators, fibers |

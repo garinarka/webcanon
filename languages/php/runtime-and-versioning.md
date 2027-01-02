@@ -77,6 +77,13 @@ Do not assume:
 
 Record relevant SAPI, PHP version, extension versions, and configuration assumptions when they affect behavior or verification.
 
+Key CLI versus PHP-FPM runtime differences to verify:
+
+- **Execution timeouts and limits:** CLI defaults to `max_execution_time = 0`, whereas PHP-FPM enforces per-request PHP and pool timeouts (such as `request_terminate_timeout`).
+- **OPcache behavior:** OPcache is typically enabled in shared worker memory under PHP-FPM—where `validate_timestamps` or preloading can require an FPM reload after code changes—and disabled by default in CLI (`opcache.enable_cli=0`).
+- **Process and state lifecycle:** Traditional PHP-FPM isolates and tears down request state after each HTTP request, whereas long-running CLI workers retain memory, static state, and connections across jobs and require explicit cleanup and reconnection handling.
+- **I/O and superglobals:** Web SAPIs populate HTTP superglobals and emit HTTP headers; CLI interacts via `STDIN`/`STDOUT`/`STDERR` and `$argv`/`$argc`.
+
 ## 5. Upgrade and compatibility workflow
 
 Before upgrading a project:
@@ -96,4 +103,5 @@ Do not assume that a successful upgrade on a developer laptop proves production 
 - [SRC-PHP-SUPPORTED-VERSIONS](../../sources/registry.md#src-php-supported-versions)
 - [SRC-PHP-RELEASES](../../sources/registry.md#src-php-releases)
 - [SRC-PHP-86-MIGRATION](../../sources/registry.md#src-php-86-migration)
+- [Version compatibility](./version-compatibility.md)
 - [PHP verification guidance](./verification.md)
