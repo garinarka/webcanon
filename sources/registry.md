@@ -429,7 +429,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living documentation; status: current at access
 - **Applicability:** Framework APIs, architecture, HTTP, validation, authentication, authorization, Eloquent, testing, and deployment. Use the versioned page relevant to the claim.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Follow the exact Laravel documentation site's copyright and license notices; link and cite metadata rather than reproducing substantial documentation.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** The 13.x documentation branch is a moving track, not an immutable patch-level snapshot. Confirm the installed framework version and changelog before applying guidance.
 
 ### SRC-LARAVEL-13X-RELEASES
@@ -441,8 +441,20 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x release notes; living page; status: current at access
 - **Applicability:** Semantic versioning, supported PHP versions, release dates, bug-fix and security-fix support windows, and major-version changes.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite factual release metadata; follow the page's exact reuse notices for reproduced content.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Support dates and supported runtime versions can change. Recheck before making current support claims; framework support does not guarantee compatibility of every third-party dependency.
+
+### SRC-LARAVEL-13X-UPGRADE
+
+- **Title:** Laravel Upgrade Guide (12.x to 13.0)
+- **Publisher:** Laravel / The Laravel Team
+- **URL:** https://laravel.com/docs/13.x/upgrade
+- **Class / type:** B — Primary issuing / implementation authority; official framework upgrade guide
+- **Version / status:** Laravel 13.x documentation track; living page; status: current at access
+- **Applicability:** High-, medium-, and low-impact breaking changes, dependency floor updates (e.g., `laravel/framework` `^13.0`, `phpunit/phpunit` `^12.0`, `pestphp/pest` `^4.0`), and migration steps from Laravel 12.x to 13.0.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
+- **Limitations:** Covers upgrading from Laravel 12.x to 13.0 only; projects upgrading across multiple major versions must review each intervening upgrade guide.
 
 ### SRC-LARAVEL-13X-LIFECYCLE
 
@@ -453,7 +465,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Application entry, bootstrap, service providers, HTTP kernel/application handling, routing, middleware, and response lifecycle.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; do not reproduce substantial documentation without checking exact notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** High-level lifecycle description; inspect the installed framework source and application skeleton for version- and project-specific details.
 
 ### SRC-LARAVEL-13X-CONTAINER
@@ -465,7 +477,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Dependency injection, automatic resolution, bindings, contextual bindings, and container resolution behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Binding lifecycle and resolution behavior must be evaluated against long-running workers and the actual application runtime.
 
 ### SRC-LARAVEL-13X-PROVIDERS
@@ -477,7 +489,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Application bootstrapping, provider registration, register/boot phases, and deferred providers.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Application skeleton and provider registration conventions can differ between major versions; verify the installed project structure.
 
 ### SRC-LARAVEL-13X-ROUTING
@@ -489,7 +501,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Route declaration, route groups, named routes, route model binding, and routing behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Route registration and middleware configuration must be checked against the installed major version and application's bootstrap configuration.
 
 ### SRC-LARAVEL-13X-MIDDLEWARE
@@ -501,8 +513,20 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** HTTP request filtering, middleware registration, aliases, groups, and pipeline behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Middleware order and defaults depend on the effective application configuration; inspect the actual stack.
+
+### SRC-LARAVEL-13X-CSRF
+
+- **Title:** Laravel CSRF Protection
+- **Publisher:** Laravel / The Laravel Team
+- **URL:** https://laravel.com/docs/13.x/csrf
+- **Class / type:** B — Primary issuing / implementation authority; official framework HTTP security documentation
+- **Version / status:** Laravel 13.x documentation track; living page; status: current at access
+- **Applicability:** Request forgery protection via `PreventRequestForgery` middleware, `Sec-Fetch-Site` origin verification, token fallback, and exclusion configuration.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
+- **Limitations:** Applies to browser-based stateful request models; does not replace server-side authorization or API token security controls.
 
 ### SRC-LARAVEL-13X-REQUESTS
 
@@ -513,7 +537,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Request object, input, cookies, files, headers, and request access patterns.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Request access is not equivalent to validation, authorization, or safe interpretation of untrusted data.
 
 ### SRC-LARAVEL-13X-VALIDATION
@@ -525,7 +549,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Validator rules, validated input, Form Requests, and validation error behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Validation does not establish authorization or replace database constraints and domain invariants.
 
 ### SRC-LARAVEL-13X-AUTHENTICATION
@@ -537,7 +561,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Guards, user providers, authentication configuration, and framework authentication behavior.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** First-party packages such as Sanctum and Passport have independent versioning and security considerations; do not infer their behavior from framework-core documentation.
 
 ### SRC-LARAVEL-13X-AUTHORIZATION
@@ -549,7 +573,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Gates, policies, and authorization of user actions against application resources.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Framework mechanisms do not automatically guarantee object-, tenant-, or function-level authorization; application policy and tests remain necessary.
 
 ### SRC-LARAVEL-13X-ELOQUENT
@@ -561,7 +585,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Models, relationships, query behavior, mass assignment, persistence, and ORM lifecycle.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Eloquent does not replace database-engine knowledge, schema constraints, transaction reasoning, or query review.
 
 ### SRC-LARAVEL-13X-DEPLOYMENT
@@ -573,7 +597,7 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Version / status:** Laravel 13.x documentation track; living page; status: current at access
 - **Applicability:** Minimum PHP version and extensions, web-server document root, writable directories, and production deployment considerations.
 - **Access date / state:** 2027-01-02 / `verified`
-- **Reuse:** Link and cite; follow exact documentation reuse notices.
+- **Reuse:** Official documentation source repository (github.com/laravel/docs, 13.x branch) is licensed under the MIT License (Copyright (c) Taylor Otwell); website design, branding, and trademarks are separate—prefer linking and original summaries and verify exact notices before reproducing.
 - **Limitations:** Deployment guidance is a starting point, not a substitute for infrastructure-specific hardening and operational verification.
 
 ## 3. Maintenance rules
