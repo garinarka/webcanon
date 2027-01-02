@@ -204,6 +204,115 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** Copyrighted standard (all rights reserved); cite metadata, official abstract, and link only; do not reproduce normative text
 - **Limitations:** Relevant only where a keyword-driven approach is selected.
 
+
+### SRC-W3C-WEB-STANDARDS
+
+- **Title:** Web Standards
+- **Publisher:** World Wide Web Consortium (W3C)
+- **URL:** https://www.w3.org/standards/
+- **Class / type:** B — Primary issuing authority overview; standards catalogue
+- **Version / status:** Living catalogue; status: current at access
+- **Applicability:** Identifies W3C standards and explains the role of Recommendations in the open web platform.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Follow W3C copyright and licensing notices for the exact page or asset.
+- **Limitations:** An overview page is not a substitute for the specific normative specification.
+
+### SRC-WHATWG-HTML
+
+- **Title:** HTML Living Standard
+- **Publisher:** WHATWG
+- **URL:** https://html.spec.whatwg.org/multipage/
+- **Class / type:** A — Normative authority; living web platform standard
+- **Version / status:** Living Standard; updated continuously; status: current at access (last updated 1 January 2027)
+- **Applicability:** HTML syntax, semantics, DOM integration, and browser processing behavior.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Check WHATWG specification and repository notices before reproducing text or assets.
+- **Limitations:** Dense normative specification; use explanatory material for learning, but resolve normative ambiguity against the standard.
+
+### SRC-W3C-CSS-SNAPSHOT-2025
+
+- **Title:** CSS Snapshot 2025
+- **Publisher:** W3C CSS Working Group
+- **URL:** https://www.w3.org/TR/css-2025/
+- **Class / type:** A — Standards-body publication; W3C Group Note (not a Recommendation)
+- **Version / status:** Snapshot dated 18 September 2025; status: published Group Note
+- **Applicability:** Overview of CSS specification modules and their maturity as of 2025.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Check the exact W3C document notice before reproducing.
+- **Limitations:** CSS Snapshot describes specification status, not browser adoption or a single CSS specification; check individual modules and compatibility data.
+
+### SRC-W3C-WAI-WCAG-OVERVIEW
+
+- **Title:** WCAG 2 Overview
+- **Publisher:** W3C Web Accessibility Initiative (WAI)
+- **URL:** https://www.w3.org/WAI/standards-guidelines/wcag/
+- **Class / type:** B — Primary issuing authority guidance and explanatory overview
+- **Version / status:** Living overview; status: current at access
+- **Applicability:** Explains WCAG versions, principles, supporting documents, and conformance model.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Follow the exact W3C page's copyright and licensing notices.
+- **Limitations:** Explanatory overview; use the dated WCAG Recommendation for normative conformance criteria.
+
+### SRC-MDN-HTML-SEMANTICS
+
+- **Title:** Structuring content with HTML
+- **Publisher:** MDN Web Docs
+- **URL:** https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+- **Class / type:** D — Curated technical reference and educational documentation
+- **Version / status:** Living documentation; status: current at access
+- **Applicability:** Explanatory guidance for HTML structure, semantics, forms, links, images, and related authoring practices.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** MDN content generally uses Creative Commons Attribution-ShareAlike; verify the specific page and embedded assets before reuse.
+- **Limitations:** Secondary explanatory resource; use WHATWG HTML for normative behavior and test browser-specific implementation where needed.
+
+### SRC-W3C-DESIGN-PRINCIPLES
+
+- **Title:** Web Platform Design Principles
+- **Publisher:** W3C
+- **URL:** https://www.w3.org/TR/design-principles/
+- **Class / type:** B — Standards-community design guidance
+- **Version / status:** Living document; status: current at access
+- **Applicability:** Design principles for web platform features, including accessibility and broad usability by default.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Follow the exact W3C document notice before reproducing.
+- **Limitations:** Design principles are guidance, not a substitute for normative specifications or user research.
+
+### SRC-WEBDEV-CORE-WEB-VITALS
+
+- **Title:** Web Vitals
+- **Publisher:** Google Chrome team / web.dev
+- **URL:** https://web.dev/articles/vitals
+- **Class / type:** B — Primary platform-vendor guidance for Google's Web Vitals
+- **Version / status:** Living guidance; status: current at access
+- **Applicability:** Definitions, measurement, and recommended thresholds for Core Web Vitals.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Check web.dev and embedded asset notices before reproducing.
+- **Limitations:** Metrics and thresholds can evolve; Core Web Vitals are not a complete performance model or universal SLA.
+
+### SRC-GOOGLE-SEO-STARTER
+
+- **Title:** SEO Starter Guide
+- **Publisher:** Google Search Central
+- **URL:** https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+- **Class / type:** B — Primary search-platform vendor guidance
+- **Version / status:** Living documentation; status: current at access
+- **Applicability:** Guidance for making content understandable and discoverable by Google Search.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Follow Google developer documentation terms and notices for exact material.
+- **Limitations:** Google-specific guidance; does not guarantee crawling, indexing, ranking, or outcomes on other search engines.
+
+### SRC-OWASP-TOP10-2025
+
+- **Title:** OWASP Top 10:2025
+- **Publisher:** OWASP Foundation
+- **URL:** https://top10.owasp.org/
+- **Class / type:** C — Maintainer / project authority; security awareness document
+- **Version / status:** 2025 release; status: current released version at access
+- **Applicability:** Awareness of prominent web application security risk categories.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Check OWASP project license and exact artifact notices before reuse.
+- **Limitations:** Awareness document, not a complete security standard, risk assessment, or proof of application security.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
