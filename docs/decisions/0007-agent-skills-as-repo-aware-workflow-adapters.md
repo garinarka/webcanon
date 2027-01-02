@@ -40,6 +40,7 @@ Adopt repository-aware workflow adapters for the initial Agent Skills package:
 - Skills require the WebCanon checkout to be present in the active workspace.
 - They are not self-contained knowledge bundles and are not yet suitable as standalone packages for arbitrary target repositories.
 - Canonical path references must be maintained as the repository evolves.
+- Repository-root canonical paths diverge from the Agent Skills specification's skill-root `references/` convention and will not resolve in standalone installs or clients that mount only the skill directory.
 - Runtime activation and client compatibility remain untested.
 
 ## Alternatives considered
@@ -67,6 +68,8 @@ Deferred until the canonical metadata schema and deterministic packaging/validat
 ## Related documents
 
 - [ADR 0002: Canonical knowledge and agent adapters](./0002-canonical-knowledge-and-agent-adapters.md)
+- [ADR 0006: Establish repository agent integration adapters](./0006-agent-integration-adapter-contract.md)
 - [Agent Skills packaging strategy](../agent-integration/skills-packaging.md)
+- [Security and trust boundaries](../agent-integration/security-and-trust-boundaries.md)
 - [Skills catalog](../../skills/README.md)
 - [System architecture](../architecture/system-architecture.md)
