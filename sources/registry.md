@@ -360,6 +360,18 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** Metadata and factual release information; check exact notices before reproducing release assets or substantial text.
 - **Limitations:** Historical release listings do not imply that a branch remains supported. Use `SRC-PHP-SUPPORTED-VERSIONS` for lifecycle status.
 
+### SRC-PHP-86-RELEASE-ANNOUNCEMENT
+
+- **Title:** PHP 8.6 Release Announcement
+- **Publisher:** The PHP Project
+- **URL:** https://www.php.net/releases/8.6/en.php
+- **Class / type:** B — Primary issuing / implementation authority; official language release announcement
+- **Version / status:** PHP 8.6.0; released 19 November 2026; status: current major/minor release line at access
+- **Applicability:** High-level description of PHP 8.6 language and runtime additions, including partial function application, the Duration class, polling API, `clamp()`, `SortDirection`, and readonly property defaults.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Check the PHP website and manual notices before reproducing announcement text or assets.
+- **Limitations:** Announcement is a release overview, not a complete specification or migration checklist. Consult the versioned manual and migration guide for detailed behavior and compatibility.
+
 ### SRC-PHP-86-MIGRATION
 
 - **Title:** Migrating from PHP 8.5.x to PHP 8.6.x
