@@ -876,6 +876,66 @@ This is an initial curated set, not an exhaustive bibliography or a claim that a
 - **Reuse:** Copyrighted Oracle documentation (explicitly NOT distributed under a GPL license per the MySQL 8.4 Reference Manual legal notice; restricted redistribution); link and summarize in original language rather than reproducing substantial text.
 - **Limitations:** Release numbering and currently preferred LTS tracks can evolve. MySQL 8.4 is an LTS series but is not necessarily the newest LTS series; verify current product lifecycle before deployment decisions.
 
+### SRC-MICROSOFT-ARCH-STYLES
+
+- **Title:** Architecture Styles
+- **Publisher:** Microsoft
+- **URL:** https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/
+- **Class / type:** E — Expert secondary interpretation; vendor architecture guidance
+- **Version / status:** Living Microsoft Learn documentation; status: current at access
+- **Applicability:** Architecture style constraints, trade-offs, selection from workload requirements and quality attributes.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Microsoft Learn documentation repositories generally license documentation text under CC BY 4.0 and code samples separately under MIT (verified directly on github.com/dotnet/docs); verify page-specific notices, embedded assets, and trademarks before reproducing, preserve attribution, and indicate modifications.
+- **Limitations:** Cloud architecture guidance includes Azure context and is Class E (not normative authority) for general vendor-neutral architecture decisions; adapt concepts to the target platform and workload.
+
+### SRC-MICROSOFT-WEB-ARCH
+
+- **Title:** Common Web Application Architectures
+- **Publisher:** Microsoft
+- **URL:** https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures
+- **Class / type:** E — Expert secondary interpretation; vendor application architecture guidance
+- **Version / status:** Living Microsoft Learn documentation; status: current at access
+- **Applicability:** Layered web application structures, separation of concerns, dependency and maintainability trade-offs.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Microsoft Learn documentation repositories generally license documentation text under CC BY 4.0 and code samples separately under MIT (verified directly on github.com/dotnet/docs); verify page-specific notices, embedded assets, and trademarks before reproducing, preserve attribution, and indicate modifications.
+- **Limitations:** Examples use .NET and guidance is Class E (not normative authority) for general vendor-neutral architecture decisions; architectural concepts must not be mistaken for PHP/Laravel-specific implementation instructions.
+
+### SRC-MICROSOFT-DOMAIN-ANALYSIS
+
+- **Title:** Use Domain Analysis to Model Microservices
+- **Publisher:** Microsoft
+- **URL:** https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis
+- **Class / type:** E — Expert secondary interpretation; vendor domain-driven design guidance
+- **Version / status:** Living Microsoft Learn documentation; status: current at access
+- **Applicability:** Domain analysis, bounded contexts, ubiquitous language, entities, aggregates, and domain boundaries.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** Microsoft Learn documentation repositories generally license documentation text under CC BY 4.0 and code samples separately under MIT (verified directly on github.com/dotnet/docs); verify page-specific notices, embedded assets, and trademarks before reproducing, preserve attribution, and indicate modifications.
+- **Limitations:** Presented in a microservices context and Class E (not normative authority) for general domain modeling decisions; DDD concepts do not require a microservices deployment.
+
+### SRC-AWS-HEXAGONAL
+
+- **Title:** Hexagonal Architecture Pattern
+- **Publisher:** Amazon Web Services
+- **URL:** https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/hexagonal-architecture.html
+- **Class / type:** E — Expert secondary interpretation; vendor architecture pattern guidance
+- **Version / status:** Living AWS Prescriptive Guidance; status: current at access
+- **Applicability:** Ports and adapters, dependency inversion, application/domain isolation, and adapter boundaries.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** AWS documentation prose is licensed under CC BY-SA 4.0 and code samples separately under MIT-0; trademarks and third-party assets remain separate. Adapting or redistributing prose triggers CC BY-SA 4.0 ShareAlike obligations—prefer linking and original summaries and verify exact page notices before reproducing.
+- **Limitations:** AWS examples use AWS services and guidance is Class E (not normative authority) for general vendor-neutral architecture decisions; apply the pattern independently of the vendor-specific implementation.
+
+### SRC-AWS-HEXAGONAL-BEST-PRACTICES
+
+- **Title:** Best Practices for Hexagonal Architecture
+- **Publisher:** Amazon Web Services
+- **URL:** https://docs.aws.amazon.com/prescriptive-guidance/latest/hexagonal-architectures/best-practices.html
+- **Class / type:** E — Expert secondary interpretation; vendor architecture implementation guidance
+- **Version / status:** Living AWS Prescriptive Guidance; status: current at access
+- **Applicability:** Practical boundaries between entry points, domain logic, ports, and secondary adapters.
+- **Access date / state:** 2027-01-02 / `verified`
+- **Reuse:** AWS documentation prose is licensed under CC BY-SA 4.0 and code samples separately under MIT-0; trademarks and third-party assets remain separate. Adapting or redistributing prose triggers CC BY-SA 4.0 ShareAlike obligations—prefer linking and original summaries and verify exact page notices before reproducing.
+- **Limitations:** Example folder structures are illustrative and Class E (not normative authority) for general vendor-neutral architecture decisions; validate abstraction cost and framework conventions.
+
 ## 3. Maintenance rules
 
 - Assign stable IDs; never reuse an ID for a different publication.
